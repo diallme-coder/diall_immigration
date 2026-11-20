@@ -2,7 +2,7 @@
 
 A private, static study aid for organizing a person's own history and practicing recall and general hearing questions.
 
-The app asks about language first. If French is selected, the **English version** button translates text in the browser with the French-to-English Marian model. The translation is editable and should be checked by a qualified interpreter before it is used for hearing preparation.
+The app asks about language first. If French is selected, the **Use reviewed English version** button translates text in the browser with the French-to-English Marian model and fills the English text box. The translation is editable and should be checked by a qualified interpreter before it is used for hearing preparation.
 
 ## Run
 
