@@ -4,6 +4,8 @@ A private, static study aid for organizing a person's own history and practicing
 
 The app accepts English text only. If records are in French, have a qualified interpreter prepare an English version before uploading or pasting them.
 
+After organizing the history, the study guide offers an English/French language switch for its headings, instructions, memory prompts, and judge/lawyer practice questions. Original passages from the uploaded history remain in English; the French switch does not translate case-specific source text.
+
 ## Run
 
 Open `index.html` in a modern browser or serve this directory over HTTP. No application server or build step is required.
