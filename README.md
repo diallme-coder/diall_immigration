@@ -1,0 +1,11 @@
+# Immigration hearing prep
+
+A private, static study aid for organizing a person's own history and practicing recall and general hearing questions.
+
+## Run
+
+Open `index.html` in a modern browser or serve this directory over HTTP. No application server or build step is required.
+
+## Privacy and limitations
+
+Text is processed in the browser and is not uploaded or saved. PDF text extraction loads PDF.js from cdnjs; PDF content remains in the browser. Scanned PDFs require OCR or pasted text. This tool provides general practice prompts only and is not legal advice, legal representation, or a prediction of questions at a hearing.
