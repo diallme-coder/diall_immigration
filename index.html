@@ -3,114 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f4ef">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F3F6F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1A22" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:,">
 <title>Hearing Prep — Your story, clearly remembered</title>
 <meta name="description" content="A private study aid to review your immigration history and practice hearing questions.">
 <style>
-:root{color-scheme:light;--bg:#f5f4ef;--paper:#fffefa;--ink:#17231e;--muted:#66736c;--line:#dfe4dc;--green:#176c50;--green-dark:#10523d;--mint:#e8f2eb;--gold:#edc36a;--gold-soft:#fff5da;--red:#a83d35;--shadow:0 12px 40px #1b30260c;--serif:Georgia,"Times New Roman",serif}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}.shell{max-width:1160px;margin:auto;padding:0 28px}.topbar{height:74px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;gap:11px;align-items:center;font-size:14px;font-weight:750}.mark{width:34px;height:34px;border-radius:11px;background:var(--green);color:white;display:grid;place-items:center;font:22px var(--serif)}.topnote{font-size:12px;color:var(--muted)}
-.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:44px;align-items:center;padding:53px 0 34px}.eyebrow,.kicker{color:var(--green);font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:20px;height:1px;vertical-align:middle;margin-right:8px;background:var(--green)}h1,h2,h3,p{margin-top:0}h1{max-width:650px;margin:12px 0;font:400 clamp(38px,5vw,62px)/1.02 var(--serif);letter-spacing:-.04em}.hero p{max-width:560px;color:var(--muted)}.caution{padding:17px 19px;border:1px solid #e8dfc7;border-radius:15px;background:var(--gold-soft);font-size:13px;color:#625432}.caution strong{display:block;color:#463a1e;margin-bottom:4px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:19px}.step{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:11px;background:#fffefa9e;font-size:12px;font-weight:700}.num{width:26px;height:26px;display:grid;place-items:center;flex:none;border-radius:50%;background:var(--mint);color:var(--green);font-size:11px}
-.workspace{display:grid;grid-template-columns:1.1fr .9fr;gap:17px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.import{padding:23px}.kicker{margin:0 0 4px}h2{margin-bottom:5px;font:400 27px/1.15 var(--serif);letter-spacing:-.02em}.sub{margin:0;color:var(--muted);font-size:13px}.privacy{margin:16px 0;padding:11px 12px;border-radius:10px;background:#eef5ef;color:#335f4b;font-size:11px}.privacy b{color:#244e3b}.drop{display:flex;align-items:center;gap:13px;padding:14px;border:1px dashed #aebbb0;border-radius:11px;background:#fbfcf8}.upload-icon{width:38px;height:38px;display:grid;place-items:center;flex:none;border-radius:11px;background:var(--mint);color:var(--green);font-size:19px}.drop-copy{flex:1;min-width:0}.drop-copy b{display:block;font-size:12px}.drop-copy span{display:block;color:var(--muted);font-size:10px}.file-input{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.file-label{display:inline-flex;align-items:center;min-height:36px;padding:0 11px;border:1px solid var(--line);border-radius:9px;background:white;font-size:11px;font-weight:700;cursor:pointer}.file-label:hover{border-color:var(--green);color:var(--green)}.file-input:focus-visible+.file-label{outline:3px solid #a9d2bc;outline-offset:2px}.divider{display:flex;align-items:center;gap:10px;margin:13px 0;color:#88938b;font-size:10px}.divider:before,.divider:after{content:"";height:1px;flex:1;background:var(--line)}label[for=storyText]{display:block;margin-bottom:5px;font-size:12px;font-weight:750}textarea{width:100%;min-height:128px;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);resize:vertical;font-size:12px;line-height:1.55}textarea:focus-visible{outline:3px solid #b5d8c3;border-color:var(--green)}.meta{display:flex;justify-content:space-between;gap:8px;margin:5px 0 13px;color:var(--muted);font-size:10px}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{min-height:41px;padding:0 14px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);font-size:12px;font-weight:750;cursor:pointer}.btn:hover{border-color:var(--green);color:var(--green)}.btn.primary{border-color:var(--green);background:var(--green);color:white}.btn.primary:hover{background:var(--green-dark)}.btn:disabled{opacity:.5;cursor:not-allowed}.status{min-height:18px;margin:9px 0 0;color:var(--muted);font-size:11px}.status.error{color:var(--red)}
-.side{display:grid;gap:13px}.side-card{padding:20px}.side-card h3{margin:0 0 6px;font:400 21px var(--serif)}.side-card p{margin:0;color:var(--muted);font-size:12px}.checklist{display:grid;gap:9px;margin:14px 0 0;padding:0;list-style:none;font-size:11px}.checklist li{display:flex;gap:8px}.check{color:var(--green);font-weight:800}.legal-note{padding:15px 17px;border:1px solid #e8dfc7;border-radius:13px;background:#fff8e7;color:#665a3d;font-size:11px}.legal-note b{display:block;margin-bottom:3px;color:#473b20}
-.results{margin:29px 0 50px}.results[hidden],[hidden]{display:none!important}.results-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:13px}.results-head h2{font-size:31px}.result-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}.result-count{color:var(--muted);font-size:11px}.lang-toggle{display:flex;gap:3px;padding:3px;border:1px solid var(--line);border-radius:9px;background:#efefe9}.lang-toggle button{min-height:30px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:var(--muted);font-size:11px;font-weight:750;cursor:pointer}.lang-toggle button[aria-pressed=true]{background:var(--paper);color:var(--green);box-shadow:0 1px 4px #1c2a2012}.tabs{display:flex;gap:5px;overflow:auto;padding:5px;margin-bottom:13px;border:1px solid var(--line);border-radius:11px;background:#efefe9}.tab{min-height:36px;padding:0 13px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:11px;font-weight:750;cursor:pointer;white-space:nowrap}.tab[aria-selected=true]{background:var(--paper);color:var(--green);box-shadow:0 1px 5px #1c2a2012}.tab:focus-visible,.btn:focus-visible,.question summary:focus-visible,.lang-toggle button:focus-visible{outline:3px solid #a9d2bc;outline-offset:2px}.result-grid{display:grid;grid-template-columns:1fr .8fr;gap:13px;align-items:start}.result-card{padding:19px}.result-card h3{margin:0 0 5px;font:400 21px var(--serif)}.result-card>p{margin:0 0 13px;color:var(--muted);font-size:11px}.facts,.questions{display:grid;gap:8px}.fact{display:grid;grid-template-columns:88px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:11px}.fact-date{color:var(--green);font-weight:750}.fact-copy{white-space:pre-wrap;overflow-wrap:anywhere}.quiz{min-height:220px;display:flex;flex-direction:column;justify-content:space-between;padding:18px;border-radius:12px;background:#173f32;color:white}.quiz-label{color:#b9d8c9;font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.quiz-question{margin:15px 0;font:400 21px/1.25 var(--serif)}.quiz-answer{padding:10px;border:1px solid #ffffff36;border-radius:9px;background:#ffffff0b;color:#eff8f2;font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere}.answer-label{display:block;margin-bottom:4px;color:#b9d8c9;font-size:9px;font-weight:800;text-transform:uppercase}.quiz-controls{display:flex;align-items:center;gap:7px;margin-top:14px}.quiz-controls .btn{min-height:33px;padding:0 9px;border-color:#ffffff40;background:#ffffff0e;color:white;font-size:10px}.quiz-controls .btn:hover{border-color:#d6ecdf;color:white}.position{margin-left:auto;color:#c1d9cc;font-size:10px}.progress{height:4px;margin-top:12px;border-radius:5px;background:#ffffff36;overflow:hidden}.progress span{display:block;width:0;height:100%;background:var(--gold)}.question{padding:11px;border:1px solid var(--line);border-radius:10px;background:#fffefa}.question-top{display:flex;gap:9px}.qnum{width:22px;height:22px;display:grid;place-items:center;flex:none;border-radius:7px;background:var(--mint);color:var(--green);font-size:9px;font-weight:800}.qtext{font-size:11px;font-weight:650}.question details{margin:8px 0 0 31px}.question summary{color:var(--green);font-size:10px;font-weight:750;cursor:pointer}.source{margin:6px 0 0;padding:8px;border-radius:7px;background:#f2f5ef;color:#4f5c53;font-size:10px;white-space:pre-wrap}.empty-state{padding:18px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:11px;text-align:center}footer{padding-bottom:26px;color:var(--muted);font-size:10px}
-.source-note{margin:0 0 14px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fffefa;color:#526058;font-size:11px;line-height:1.6}.source-note strong{display:block;margin-bottom:4px;color:var(--ink)}.source-note p{margin:0 0 5px}.source-note p:last-child{margin-bottom:0}.source-note a{color:var(--green);font-weight:700;text-underline-offset:2px}.source-note a:hover{color:var(--green-dark)}
-@media(max-width:800px){.hero{grid-template-columns:1fr;gap:15px;padding:39px 0 25px}.caution{max-width:570px}.workspace{grid-template-columns:1fr}.side{grid-template-columns:1fr 1fr}.result-grid{grid-template-columns:1fr}}
-@media(max-width:540px){.shell{padding:0 16px}.topbar{height:62px}.hero{padding:30px 0 22px}h1{font-size:44px}.steps{gap:6px}.step{padding:9px 7px;gap:6px;font-size:9px}.num{width:22px;height:22px}.import{padding:16px}.drop{align-items:flex-start;flex-wrap:wrap}.drop-copy{min-width:calc(100% - 51px)}.file-label{margin-left:51px}.side{grid-template-columns:1fr}.results-head{align-items:flex-start;flex-direction:column;gap:8px}.result-actions{justify-content:flex-start}.result-card{padding:15px}.fact{grid-template-columns:72px 1fr}}
-body{background:radial-gradient(ellipse at 86% 5%,#e7eee5 0,transparent 31%),var(--bg);letter-spacing:-.01em}
-.shell{max-width:1200px}
-.topbar{height:78px;border-color:#d8dfd7}
-.mark{box-shadow:0 5px 13px #176c5026}
-.hero{padding:63px 0 42px;gap:58px}
-h1{font-size:clamp(44px,6vw,72px);line-height:.99;letter-spacing:-.05em}
-.hero p{font-size:16px;line-height:1.75}
-.caution{padding:21px 22px;border-radius:17px;box-shadow:0 10px 28px #6b54200b;line-height:1.7}
-.steps{gap:14px;margin-bottom:22px}
-.step{min-height:58px;padding:14px;border-color:#dce3db;background:#fffefaad;transition:transform .18s ease,border-color .18s ease}
-.step:hover{transform:translateY(-2px);border-color:#b9cbbd}
-.workspace{gap:20px}
-.panel{border-radius:18px;box-shadow:0 14px 36px #233a2a0a}
-.import{padding:28px}
-.privacy{padding:13px 14px;line-height:1.65}
-.drop{min-height:68px;transition:border-color .18s ease,background .18s ease}
-.drop:hover{border-color:var(--green);background:#f6faf5}
-.file-label,.btn{transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease}
-.btn.primary{box-shadow:0 5px 13px #176c5024}
-.btn.primary:hover{transform:translateY(-1px)}
-textarea{min-height:150px}
-.side{gap:15px}
-.side-card{padding:23px}
-.legal-note{line-height:1.65}
-.results{margin-top:38px}
-.tabs{padding:6px}
-.tab{min-height:40px;padding:0 16px}
-.result-card{padding:22px}
-.question{padding:13px}
-.question details[open]{margin-top:11px}
-.source{line-height:1.65}
-footer{padding-top:5px;line-height:1.7}
-@media(max-width:800px){.hero{padding:43px 0 30px;gap:20px}.hero p{font-size:15px}}
-@media(max-width:540px){.topbar{height:66px}.hero{padding:34px 0 24px}h1{font-size:clamp(42px,12vw,54px)}.steps{gap:7px}.step{min-height:52px;padding:8px}.import,.result-card{padding:17px}.side-card{padding:19px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-.reader-section{margin:28px 0}.reader-options{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}.reader-option{padding:20px}.reader-option h3{margin:0 0 5px;font:400 21px var(--serif)}.reader-option p{color:var(--muted);font-size:12px}.reader-option .file-label{margin-top:5px}.reader-file-name{margin:8px 0 0;color:var(--muted);font-size:11px;overflow-wrap:anywhere}.reader-player{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:14px;padding:18px}.reader-controls{display:flex;gap:8px;align-items:center}.reader-controls .btn{min-width:76px}.reader-settings{display:flex;gap:14px;align-items:end;flex-wrap:wrap}.reader-setting{display:grid;gap:5px;color:var(--muted);font-size:11px}.reader-setting select{min-width:200px;min-height:38px;padding:0 9px;border:1px solid var(--line);border-radius:8px;background:#fffefa;color:var(--ink)}.reader-setting input[type=range]{width:145px;accent-color:var(--green)}.reader-progress{grid-column:1/-1;width:100%;height:7px;accent-color:var(--green)}.reader-status{grid-column:1/-1;min-height:18px;margin:0;color:var(--muted);font-size:11px}.reader-status.error{color:var(--red)}.full-document{margin-bottom:14px}.full-document pre{max-height:520px;overflow:auto;margin:10px 0 0;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fbfcf8;color:var(--ink);font:12px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+:root{color-scheme:light dark;--bg:#F3F6F8;--surface:#fff;--ink:#1B2733;--muted:#4A5866;--accent:#1F5A87;--on-accent:#fff;--accent-soft:#E3EEF6;--note-bg:#FFF1D6;--note-ink:#5A4310;--error:#A32B2B;--line:#CBD5DC;--edge:#6B7C89;--sans:system-ui,-apple-system,"Segoe UI","Noto Sans","Helvetica Neue",sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+@media(prefers-color-scheme:dark){:root{--bg:#0F1A22;--surface:#17242F;--ink:#E6EDF2;--muted:#A3B3C0;--accent:#8CBFE6;--on-accent:#0F1A22;--accent-soft:#1D3445;--note-bg:#2E2410;--note-ink:#F2D9A0;--error:#F1A3A3;--line:#2B3C49;--edge:#6F8394}}
+*{box-sizing:border-box}html{font-size:17px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 var(--sans);overflow-wrap:anywhere}button,input,textarea,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}
+.shell{max-width:44rem;margin:auto;padding:0 20px}
+h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;letter-spacing:0}h1{font-size:clamp(2rem,6vw,2.75rem);margin:24px 0 12px}h2{font-size:1.75rem;margin-bottom:8px}h3{font-size:1.375rem;margin-bottom:8px}p,li{max-width:62ch}
+.topbar{min-height:64px;padding:12px 0;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font:600 1.25rem/1.2 var(--serif)}.topnote{font-size:.9375rem;color:var(--muted)}
+.hero{padding:32px 0 8px}.hero p{color:var(--muted);font-size:1.125rem}.eyebrow{display:none}
+.caution,.legal-note{margin:20px 0;padding:12px 16px;border:0;border-left:4px solid var(--accent);border-radius:0;background:var(--note-bg);color:var(--note-ink);font-size:1rem}.legal-note{border-left-color:var(--note-ink)}.caution strong,.legal-note b{display:block;margin-bottom:4px;color:inherit}
+.steps{display:flex;flex-wrap:wrap;gap:8px 24px;margin:20px 0 28px;padding:0;list-style:none;counter-reset:s}.step{display:flex;align-items:baseline;gap:8px;font-weight:600}.step:before{counter-increment:s;content:counter(s) ".";color:var(--accent)}
+.workspace{display:grid;grid-template-columns:1fr;gap:28px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:none}.import,.result-card,.reader-player{padding:20px}.side-card,.reader-option{background:none;border:0;border-radius:0;padding:0}
+.kicker{margin:0 0 4px;color:var(--muted);font-size:.9375rem;font-weight:600}.sub{margin:0;color:var(--muted)}.privacy{margin:16px 0;color:var(--muted);font-size:.9375rem}
+.drop{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:14px;border:1px dashed var(--edge);border-radius:6px;background:var(--surface)}.upload-icon{width:44px;height:44px;display:grid;place-items:center;flex:none;border-radius:8px;background:var(--accent-soft);color:var(--accent);font-size:1.25rem}.drop-copy{flex:1;min-width:10rem}.drop-copy b{display:block}.drop-copy span{display:block;color:var(--muted);font-size:.9375rem}
+.file-input{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.btn,.file-label{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid var(--edge);border-radius:6px;background:var(--surface);color:var(--ink);font-size:1rem;font-weight:600;cursor:pointer}.btn:hover,.file-label:hover{border-color:var(--accent);color:var(--accent)}.btn.primary{border-color:var(--accent);background:var(--accent);color:var(--on-accent)}.btn.primary:hover{color:var(--on-accent);filter:brightness(.92)}.btn:disabled{opacity:.55;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.file-input:focus-visible+.file-label{outline:3px solid var(--accent);outline-offset:2px}
+.divider{display:flex;align-items:center;gap:10px;margin:16px 0;color:var(--muted)}.divider:before,.divider:after{content:"";height:1px;flex:1;background:var(--line)}
+label[for=storyText]{display:block;margin-bottom:6px;font-weight:600}textarea{width:100%;min-height:11rem;padding:12px;border:1px solid var(--edge);border-radius:6px;background:var(--surface);color:var(--ink);resize:vertical;font-size:1rem;line-height:1.55}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:6px 0 16px;color:var(--muted);font-size:.9375rem}.actions{display:flex;gap:8px;flex-wrap:wrap}.status{min-height:1.5rem;margin:10px 0 0;color:var(--muted)}.status.error{color:var(--error)}
+.side{display:grid;gap:8px}.side-card h3{margin:0 0 6px}.side-card p{margin:0;color:var(--muted)}.checklist{display:grid;gap:8px;margin:12px 0 0;padding:0;list-style:none}.checklist li{display:flex;gap:10px}.check{color:var(--accent);font-weight:700;flex:none}
+.results{margin:40px 0 56px}.results[hidden],[hidden]{display:none!important}.results-head{display:flex;flex-direction:column;gap:12px;margin-bottom:12px}.result-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.result-count{color:var(--muted);font-size:.9375rem}
+.lang-toggle{display:flex;gap:4px;padding:3px;border:1px solid var(--edge);border-radius:8px}.lang-toggle button{min-height:44px;padding:0 14px;border:0;border-radius:6px;background:transparent;color:var(--ink);font-size:1rem;font-weight:600;cursor:pointer}.lang-toggle button[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
+.tabs{display:flex;flex-wrap:wrap;gap:0 4px;margin-bottom:16px;border-bottom:1px solid var(--line)}.tab{min-height:44px;padding:6px 14px;border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;color:var(--muted);font-size:1rem;font-weight:600;cursor:pointer;text-align:left}.tab[aria-selected=true]{color:var(--accent);border-bottom-color:var(--accent)}
+.result-grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}.result-card.full-document{order:3}.result-card>p{margin:0 0 12px;color:var(--muted)}.facts,.questions{display:grid;gap:0}
+.fact{display:grid;grid-template-columns:1fr;gap:4px;padding:12px 0;border-top:1px solid var(--line)}.fact-date{color:var(--accent);font-weight:700}.fact-copy{white-space:pre-wrap;overflow-wrap:anywhere}
+.quiz{min-height:16rem;display:flex;flex-direction:column;justify-content:space-between;padding:20px;border-radius:10px;background:var(--accent-soft);color:var(--ink)}.quiz-label,.answer-label{display:block;color:var(--muted);font-size:.9375rem;font-weight:600}.quiz-question{margin:12px 0;font:600 1.375rem/1.3 var(--serif)}.quiz-answer{padding:12px 14px;border-left:4px solid var(--accent);background:var(--surface);color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}.quiz-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}.position{flex-basis:100%;margin:4px 0 0;color:var(--muted);font-size:.9375rem}.progress{height:6px;margin-top:12px;border-radius:4px;background:var(--line);overflow:hidden}.progress span{display:block;width:0;height:100%;background:var(--accent)}
+.question{padding:14px 0;border-bottom:1px solid var(--line)}.question-top{display:flex;gap:10px}.qnum{flex:none;color:var(--accent);font-weight:700}.qtext{font-size:1.125rem;font-weight:600}.question details{margin:6px 0 0}.question summary{min-height:44px;display:flex;align-items:center;color:var(--accent);font-weight:600;cursor:pointer}.source{margin:6px 0 0;padding:12px;border-radius:6px;background:var(--accent-soft);color:var(--ink);white-space:pre-wrap}
+.empty-state{padding:18px;border:1px dashed var(--edge);border-radius:6px;color:var(--muted);text-align:center}
+.source-note{margin:0 0 16px;padding:4px 0 4px 16px;border-left:4px solid var(--line);color:var(--muted);font-size:.9375rem}.source-note strong{display:block;margin-bottom:4px;color:var(--ink)}.source-note p{margin:0 0 6px}.source-note a{color:var(--accent);font-weight:600;text-underline-offset:3px}
+footer{padding:24px 0;color:var(--muted);font-size:.9375rem}
+@media(min-width:760px){.shell{max-width:56rem;padding:0 32px}.workspace{grid-template-columns:1.4fr 1fr;gap:32px}.result-grid{grid-template-columns:1.2fr 1fr}.results-head{flex-direction:row;justify-content:space-between;align-items:flex-end}}
+@media(max-width:540px){.topnote{display:none}.actions .btn.primary{flex:1 1 100%}.import,.result-card,.reader-player{padding:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+.reader-section{margin:28px 0}.reader-options{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}.reader-option{padding:20px}.reader-option h3{margin:0 0 5px;font:400 21px var(--serif)}.reader-option p{color:var(--muted);font-size:12px}.reader-option .file-label{margin-top:5px}.reader-file-name{margin:8px 0 0;color:var(--muted);font-size:.9375rem;overflow-wrap:anywhere}.reader-player{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:14px;padding:18px}.reader-controls{display:flex;gap:8px;align-items:center}.reader-controls .btn{min-width:76px}.reader-settings{display:flex;gap:14px;align-items:end;flex-wrap:wrap}.reader-setting{display:grid;gap:5px;color:var(--muted);font-size:.9375rem}.reader-setting select{min-width:200px;min-height:38px;padding:0 9px;border:1px solid var(--line);border-radius:8px;background:#fffefa;color:var(--ink)}.reader-setting input[type=range]{width:145px;accent-color:var(--accent)}.reader-progress{grid-column:1/-1;width:100%;height:7px;accent-color:var(--accent)}.reader-status{grid-column:1/-1;min-height:18px;margin:0;color:var(--muted);font-size:.9375rem}.reader-status.error{color:var(--error)}.full-document{margin-bottom:14px}.full-document pre{max-height:520px;overflow:auto;margin:10px 0 0;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fbfcf8;color:var(--ink);font:12px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:700px){.reader-player{grid-template-columns:1fr}.reader-progress,.reader-status{grid-column:auto}}
 @media(max-width:540px){.reader-options{grid-template-columns:1fr}.reader-option,.reader-player{padding:16px}.reader-controls{flex-wrap:wrap}.reader-setting select{min-width:min(200px,80vw)}}
+.reader-setting,.reader-status,.reader-file-name,.reader-option p{font-size:1rem}.reader-status.error{color:var(--error)}.reader-setting select{width:100%;min-height:44px;border:1px solid var(--edge);background:var(--surface);color:var(--ink)}.reader-setting input[type=range]{accent-color:var(--accent)}.reader-progress{accent-color:var(--accent)}.reader-controls .btn{min-width:0;flex:1}.full-document pre{background:var(--bg);border-color:var(--line);font-size:.9375rem}
+.reader-player .reader-progress{height:7px;border-radius:5px;background:var(--line);overflow:hidden;cursor:pointer}.reader-progress span{display:block;width:0;height:100%;background:var(--accent)}.reader-position{grid-column:1/-1;margin:0;color:var(--muted);font-size:.9375rem}.reader-text{grid-column:1/-1;position:relative;max-height:320px;overflow:auto;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:1rem;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}.reader-text:focus-visible,.reader-player:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}.reader-chunk{cursor:pointer;border-radius:3px}.reader-chunk:hover{background:var(--accent-soft)}.reader-chunk.current{background:var(--note-bg);box-shadow:0 0 0 2px var(--note-bg);outline:1px solid var(--note-ink)}
+@media(max-width:700px){.reader-position,.reader-text{grid-column:auto}}
+.reader-controls{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}.reader-controls .btn{flex:1 1 5.5rem;min-width:5.5rem;white-space:nowrap}.reader-controls #readerPrevBtn,.reader-controls #readerNextBtn{flex:0 0 auto;min-width:44px}
+.reader-online{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:.9375rem;color:var(--muted)}.reader-online input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:var(--accent)}
+.reader-help{grid-column:1/-1;font-size:.9375rem}.reader-help summary{min-height:44px;display:flex;align-items:center;color:var(--accent);font-weight:600;cursor:pointer}.reader-help ul{margin:8px 0;padding-left:1.2rem}.reader-help li{margin:6px 0}
+</style>
+<style>
+.skip-link{position:absolute;left:8px;top:-60px;z-index:100;padding:10px 14px;background:#fff;color:#0b5d43;border:2px solid #0b5d43;border-radius:8px;font-weight:700}.skip-link:focus{top:8px}.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}ol.steps{list-style:none;margin:0 0 19px;padding:0}.drop{border-style:solid}main:focus{outline:none}#resultsTitle:focus{outline:none}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div class="shell">
-  <header class="topbar"><div class="brand"><span class="mark" aria-hidden="true">G</span> Grounded Prep</div><span class="topnote">English study guide · English and French voice reader</span></header>
+  <header class="topbar"><div class="brand">Grounded Prep</div><span class="topnote">English study guide · English and French voice reader</span></header>
+<main id="main" tabindex="-1">
   <section class="hero">
-    <div><div class="eyebrow">A calmer way to prepare</div><h1>Your story,<br>clearly remembered.</h1><p>Organize the history you have already shared with your lawyer, practice recalling key details, and think through questions you may hear at your immigration hearing.</p></div>
+    <div><h1>Prepare to tell your own story.</h1><p>Organize the history you have already shared with your lawyer, practice recalling key details, and think through questions you may hear at your immigration hearing.</p></div>
     <aside class="caution"><strong>Start with your own words.</strong>This tool reviews text you provide. It does not decide what happened, fill in missing facts, or write testimony for you.</aside>
   </section>
-  <div class="steps" aria-label="How it works"><div class="step"><span class="num">01</span>Import English history</div><div class="step"><span class="num">02</span>Review recall cards</div><div class="step"><span class="num">03</span>Practice questions</div></div>
+  <ol class="steps" aria-label="How it works"><li class="step">Add your English history</li><li class="step">Review recall cards</li><li class="step">Practice questions</li></ol>
   <section class="workspace" aria-label="Prepare your hearing">
     <div class="panel import">
-      <p class="kicker">Your private study space</p><h2>Bring in your history</h2><p class="sub">Upload an English text file or paste an English version reviewed with your lawyer or a qualified interpreter. French documents can be read aloud in the separate player below, but are not used in study analysis.</p>
+      <p class="kicker">Your private study space</p><h2>Add your story</h2><p class="sub">Upload an English text file or paste an English version reviewed with your lawyer or a qualified interpreter. French documents can be read aloud in the separate player below, but are not used in study analysis.</p>
       <div class="privacy"><b>Private by design.</b> Text is read in this browser only. It is not uploaded or saved. For PDFs, reader code loads from cdnjs; the PDF itself stays in your browser. Refreshing or closing this page clears the text.</div>
-      <div class="drop"><span class="upload-icon" aria-hidden="true">↥</span><div class="drop-copy"><b id="fileName">Choose a history file</b><span>TXT, MD, CSV, JSON, RTF, or PDF · up to 5 MB</span></div><input class="file-input" id="historyFile" type="file" accept=".txt,.md,.csv,.json,.rtf,.pdf,text/plain,text/markdown,text/csv,application/json,application/rtf,application/pdf"><label class="file-label" for="historyFile">Choose file</label></div>
-      <div class="divider">or paste text</div><label for="storyText">Your history or personal statement (English)</label><textarea id="storyText" maxlength="100000" placeholder="Paste the English version of your statement or notes here. Please remove details you do not need to study."></textarea>
-      <div class="meta"><span>Only use information that is yours to review.</span><span id="charCount">0 / 100,000</span></div>
-      <div class="actions"><button class="btn primary" id="analyzeBtn" type="button">Organize my history →</button><button class="btn" id="clearBtn" type="button">Clear text</button></div><p class="status" id="status" role="status" aria-live="polite"></p>
+      <div class="drop"><span class="upload-icon" aria-hidden="true">↥</span><div class="drop-copy"><b id="fileName">Choose a history file</b><span id="fileHint">TXT, MD, CSV, JSON, RTF, or PDF · up to 5 MB</span></div><input class="file-input" id="historyFile" aria-describedby="fileName fileHint" type="file" accept=".txt,.md,.csv,.json,.rtf,.pdf,text/plain,text/markdown,text/csv,application/json,application/rtf,application/pdf"><label class="file-label" for="historyFile">Choose file</label></div>
+      <div class="divider">or paste text</div><label for="storyText">Your history or personal statement (English)</label><textarea id="storyText" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="storyHint charCount" maxlength="100000" placeholder="Paste the English version of your statement or notes here. Please remove details you do not need to study."></textarea>
+      <div class="meta"><span id="storyHint">Only use information that is yours to review.</span><span id="charCount">0 / 100,000</span></div>
+      <div class="actions"><button class="btn primary" id="analyzeBtn" type="button">Show my study guide</button><button class="btn" id="clearBtn" type="button">Clear text</button></div><p class="status" id="status" role="status" aria-live="polite"></p>
     </div>
     <div class="side">
-      <div class="panel side-card"><p class="kicker">What this tool can do</p><h3>Make review manageable.</h3><p>It finds dates and key passages in your text, then turns those exact passages into memory prompts. It does not verify facts or predict your hearing.</p><ul class="checklist"><li><span class="check">✓</span>Recall cards stay tied to your source text</li><li><span class="check">✓</span>Review possible topics with your lawyer</li><li><span class="check">✓</span>Practice at your own pace, in your own words</li></ul></div>
+      <div class="panel side-card"><p class="kicker">What this tool can do</p><h3>Make review manageable.</h3><p>It finds dates and key passages in your text, then turns those exact passages into memory prompts. It does not verify facts or predict your hearing.</p><ul class="checklist"><li><span class="check" aria-hidden="true">✓</span>Recall cards stay tied to your source text</li><li><span class="check" aria-hidden="true">✓</span>Review possible topics with your lawyer</li><li><span class="check" aria-hidden="true">✓</span>Practice at your own pace, in your own words</li></ul></div>
       <div class="legal-note"><b>Important</b>Immigration law and hearing procedures differ by case and location. Questions here are general practice prompts, not legal advice or a prediction. Follow your lawyer's guidance.</div>
     </div>
   </section>
   <section class="reader-section" aria-labelledby="readerHeading">
-    <p class="kicker">Listen to your document</p><h2 id="readerHeading">Read it aloud, at your pace.</h2><p class="sub">English uses the history above. For French, upload a French document; it will be spoken in French without translation. The reader uses locally installed device voices only; voice quality depends on your available voices.</p>
+    <p class="kicker">Listen to your document</p><h2 id="readerHeading">Read it aloud, at your pace.</h2><p class="sub">English uses the history above. For French, upload a French document; it will be spoken in French without translation. The reader uses offline device voices by default, so your text stays on this device. If your device has no offline voice for a language, you can choose to allow an online voice; voice quality depends on the voices available.</p>
     <div class="reader-options">
       <article class="panel reader-option"><h3>English voice</h3><p>Hear the complete English history you pasted or uploaded above.</p><button class="btn primary" id="readEnglishBtn" type="button">Read for me in English</button></article>
       <article class="panel reader-option"><h3>French voice</h3><p>Choose a French text or text-based PDF to hear its original words in French.</p><input class="file-input" id="frenchSpeechFile" type="file" accept=".txt,.md,.csv,.json,.rtf,.pdf,text/plain,text/markdown,text/csv,application/json,application/rtf,application/pdf"><label class="file-label" for="frenchSpeechFile">Upload French file</label><p class="reader-file-name" id="frenchSpeechFileName">No French document selected</p></article>
     </div>
-    <div class="panel reader-player" role="group" aria-label="Audio player">
-      <div class="reader-controls"><button class="btn primary" id="playReaderBtn" type="button" disabled>Play</button><button class="btn" id="pauseReaderBtn" type="button" disabled>Pause</button><button class="btn" id="stopReaderBtn" type="button" disabled>Stop</button></div>
-      <div class="reader-settings"><label class="reader-setting" for="readerVoice"><span>Voice</span><select id="readerVoice" disabled><option>No local voice found</option></select></label><label class="reader-setting" for="readerRate"><span>Speed <output id="readerRateValue">1.0×</output></span><input id="readerRate" type="range" min="0.75" max="1.25" step="0.05" value="1"></label></div>
-      <progress class="reader-progress" id="readerProgress" max="100" value="0" aria-label="Reading progress"></progress>
+    <div class="panel reader-player" role="group" aria-label="Audio player" tabindex="-1">
+      <div class="reader-controls"><button class="btn" id="readerPrevBtn" type="button" aria-label="Previous sentence" disabled>‹</button><button class="btn primary" id="playReaderBtn" type="button" disabled>Play</button><button class="btn" id="pauseReaderBtn" type="button" disabled>Pause</button><button class="btn" id="stopReaderBtn" type="button" disabled>Stop</button><button class="btn" id="readerNextBtn" type="button" aria-label="Next sentence" disabled>›</button></div>
+      <div class="reader-settings"><label class="reader-setting" for="readerVoice"><span>Voice</span><select id="readerVoice" disabled><option>No local voice found</option></select></label><label class="reader-setting" for="readerRate"><span>Speed <output id="readerRateValue" aria-live="off">1.0×</output></span><input id="readerRate" type="range" min="0.5" max="2" step="0.05" value="1" aria-valuetext="1.0 times speed"></label><label class="reader-setting" for="readerSleep"><span>Sleep timer</span><select id="readerSleep"><option value="0">Off</option><option value="5">5 min</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select></label><label class="reader-online" for="readerAllowOnline"><input type="checkbox" id="readerAllowOnline"><span>Allow an online voice if no offline voice is installed. With an online voice, your text may be sent to your browser's speech provider.</span></label></div>
+      <details class="reader-help"><summary>How to install a French voice on this device</summary><ul><li><b>Windows 11:</b> Settings, Time &amp; language, Speech, then Add voices. Choose French (France), install, then restart the browser.</li><li><b>Mac:</b> System Settings, Accessibility, Spoken Content, System voice, Manage Voices. Open French and download a voice such as Amélie or Thomas.</li><li><b>iPhone or iPad:</b> Settings, Accessibility, Spoken Content, Voices, French. Download a voice.</li><li><b>Android:</b> Settings, search for “Text-to-speech output”, open the Google engine settings, then Install voice data and choose French.</li></ul><p>After installing, fully close and reopen your browser, then upload the French file again. Menu names vary by device version.</p></details>
+      <div class="reader-progress" id="readerProgress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Nothing loaded"><span></span></div>
+      <p class="reader-position" id="readerPosition" aria-hidden="true"></p>
+      <div class="reader-text" id="readerText" tabindex="0" hidden aria-label="Text being read. Click a sentence to start there. Space plays or pauses, arrow keys move by sentence, Escape stops."></div>
       <p class="reader-status" id="readerStatus" role="status" aria-live="polite">Choose “Read for me in English” or upload a French file.</p>
     </div>
   </section>
   <section class="results" id="results" aria-labelledby="resultsTitle" hidden>
-    <div class="results-head"><div><p class="kicker" id="studyGuideLabel">Your study guide</p><h2 id="resultsTitle">A clearer view of your history</h2><p class="result-count" id="languageNote">Your original history passages stay in English.</p></div><div class="result-actions"><div class="lang-toggle" id="languageToggle" role="group" aria-label="Study guide language"><button id="langEnglish" type="button" aria-pressed="true">English</button><button id="langFrench" type="button" aria-pressed="false">Français</button></div><span class="result-count" id="resultCount"></span></div></div>
-    <div class="tabs" role="tablist" id="studyTabs" aria-label="Study sections"><button class="tab" id="tab-story" role="tab" aria-selected="true" aria-controls="panel-story" type="button">Your history</button><button class="tab" id="tab-judge" role="tab" aria-selected="false" aria-controls="panel-judge" type="button">Questions a judge may ask</button><button class="tab" id="tab-lawyer" role="tab" aria-selected="false" aria-controls="panel-lawyer" type="button">Questions from your lawyer</button></div>
-    <aside class="source-note" aria-labelledby="sourceNoteHeading"><strong id="sourceNoteHeading">How these practice questions are grounded</strong><p id="sourceNoteSummary">USCIS describes defensive asylum proceedings before an immigration judge and separately describes credible-fear screening for certain expedited-removal cases. These are general process sources, not a script or prediction. Any personal answer shown comes only from your uploaded history.</p><p><a href="https://www.uscis.gov/" target="_blank" rel="noopener noreferrer">USCIS home</a> · <a href="https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/obtaining-asylum-in-the-united-states" target="_blank" rel="noopener noreferrer">Obtaining asylum</a> · <a href="https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/questions-and-answers-credible-fear-screening" target="_blank" rel="noopener noreferrer">Credible-fear Q&amp;A</a> · <a href="https://caselaw.findlaw.com/court/us-2nd-circuit/1059345.html" target="_blank" rel="noopener noreferrer">Durant v. INS (2004)</a></p><p id="sourceCaseLimit">Durant concerns appellate jurisdiction after a controlled-substance conviction; it is not a guide to asylum-merits testimony or likely hearing questions.</p></aside>
-    <div class="result-grid" id="panel-story" role="tabpanel" aria-labelledby="tab-story">
+    <div class="results-head"><div><p class="kicker" id="studyGuideLabel">Your study guide</p><h2 id="resultsTitle">A clearer view of your history</h2><p class="result-count" id="languageNote">Your original history passages stay in English.</p></div><div class="result-actions"><div class="lang-toggle" id="languageToggle" role="group" aria-label="Study guide language"><button id="langEnglish" type="button" aria-pressed="true">English</button><button id="langFrench" lang="fr" type="button" aria-pressed="false">Français</button></div><span class="result-count" id="resultCount"></span></div></div>
+    <div class="tabs" role="tablist" id="studyTabs" aria-label="Study sections"><button class="tab" id="tab-story" role="tab" aria-selected="true" aria-controls="panel-story" type="button">Your history</button><button class="tab" id="tab-judge" role="tab" tabindex="-1" aria-selected="false" aria-controls="panel-judge" type="button">Questions a judge may ask</button><button class="tab" id="tab-lawyer" role="tab" tabindex="-1" aria-selected="false" aria-controls="panel-lawyer" type="button">Questions from your lawyer</button></div>
+    <aside class="source-note" aria-labelledby="sourceNoteHeading"><strong id="sourceNoteHeading">How these practice questions are grounded</strong><p id="sourceNoteSummary">USCIS describes defensive asylum proceedings before an immigration judge and separately describes credible-fear screening for certain expedited-removal cases. These are general process sources, not a script or prediction. Any personal answer shown comes only from your uploaded history.</p><p><a href="https://www.uscis.gov/" target="_blank" rel="noopener noreferrer">USCIS home<span class="sr-only"> (opens in new tab)</span></a> · <a href="https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/obtaining-asylum-in-the-united-states" target="_blank" rel="noopener noreferrer">Obtaining asylum<span class="sr-only"> (opens in new tab)</span></a> · <a href="https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/questions-and-answers-credible-fear-screening" target="_blank" rel="noopener noreferrer">Credible-fear Q&amp;A<span class="sr-only"> (opens in new tab)</span></a> · <a href="https://caselaw.findlaw.com/court/us-2nd-circuit/1059345.html" target="_blank" rel="noopener noreferrer">Durant v. INS (2004)<span class="sr-only"> (opens in new tab)</span></a></p><p id="sourceCaseLimit">Durant concerns appellate jurisdiction after a controlled-substance conviction; it is not a guide to asylum-merits testimony or likely hearing questions.</p></aside>
+    <div class="result-grid" id="panel-story" role="tabpanel" tabindex="0" aria-labelledby="tab-story">
       <div class="panel result-card full-document" lang="en"><h3 id="documentPreviewHeading">Complete document in English</h3><p id="documentPreviewDescription">Full text as provided; it has not been translated or rewritten.</p><pre id="fullDocumentText"></pre></div>
       <div class="panel result-card"><h3 id="historyHeading">Key moments in your text</h3><p id="historyDescription">These are excerpts, not verified facts. Check them against your records and discuss anything wrong or missing with your lawyer.</p><div class="facts" id="facts"></div></div>
-      <div class="panel result-card"><h3 id="recallHeading">Recall practice</h3><p id="recallDescription">Try to remember the detail first. Then reveal the passage you provided.</p><div class="quiz"><div><span class="quiz-label" id="quizLabel">Memory card</span><p class="quiz-question" id="quizQuestion"></p><div class="quiz-answer" id="quizAnswer" hidden><span class="answer-label" id="answerLabel">From your text</span><span id="quizAnswerText"></span></div></div><div><div class="quiz-controls"><button class="btn" id="revealBtn" type="button">Reveal passage</button><button class="btn" id="prevBtn" type="button" aria-label="Previous card">←</button><button class="btn" id="nextBtn" type="button" aria-label="Next card">→</button><span class="position" id="quizPosition"></span></div><div class="progress"><span id="quizProgress"></span></div></div></div></div>
+      <div class="panel result-card"><h3 id="recallHeading">Recall practice</h3><p id="recallDescription">Try to remember the detail first. Then reveal the passage you provided.</p><div class="quiz"><div><span class="quiz-label" id="quizLabel">Memory card</span><p class="quiz-question" id="quizQuestion" aria-live="polite" aria-atomic="true"></p><div class="quiz-answer" id="quizAnswer" hidden><span class="answer-label" id="answerLabel">From your text</span><span id="quizAnswerText" lang="en"></span></div></div><div><div class="quiz-controls"><button class="btn" id="revealBtn" type="button" aria-expanded="false" aria-controls="quizAnswer">Reveal passage</button><button class="btn" id="prevBtn" type="button" aria-label="Previous card">←</button><button class="btn" id="nextBtn" type="button" aria-label="Next card">→</button><span class="position" id="quizPosition"></span></div><div class="progress"><span id="quizProgress"></span></div></div></div></div>
     </div>
-    <div class="result-grid" id="panel-judge" role="tabpanel" aria-labelledby="tab-judge" hidden><div class="panel result-card"><h3 id="judgeHeading">Questions a judge may ask</h3><p id="judgeDescription">Possible topics only. Your actual questions depend on your case, evidence, and hearing.</p><div class="questions" id="judgeQuestions"></div></div><div class="panel result-card"><h3 id="prepareHeading">Prepare thoughtfully</h3><p id="prepareDescription">Listen to the whole question. If you do not understand, cannot remember, or need a break, tell the court through the interpreter or your lawyer.</p><ul class="checklist"><li><span class="check">01</span><span id="prepareTruth">Answer truthfully. Do not guess or fill in silence.</span></li><li><span class="check">02</span><span id="prepareDiscuss">Discuss errors or inconsistencies with your lawyer.</span></li><li><span class="check">03</span><span id="prepareAsk">Ask counsel about procedure, documents, and interpretation.</span></li></ul></div></div>
-    <div class="result-grid" id="panel-lawyer" role="tabpanel" aria-labelledby="tab-lawyer" hidden><div class="panel result-card"><h3 id="lawyerHeading">Questions your lawyer may ask</h3><p id="lawyerDescription">Your lawyer may explore difficult details to help prepare you. These prompts are not a script or suggested answers.</p><div class="questions" id="lawyerQuestions"></div></div><div class="panel result-card"><h3 id="counselHeading">Bring uncertainties to counsel</h3><p id="counselDescription">You do not need to resolve every gap alone. Note what you are unsure about and ask your lawyer how to handle it honestly.</p><ul class="checklist"><li><span class="check">+</span><span id="counselDates">Dates or details you remember differently now</span></li><li><span class="check">+</span><span id="counselDocs">Documents you have or cannot find</span></li><li><span class="check">+</span><span id="counselAccess">Language, interpreter, accessibility, or safety concerns</span></li></ul></div></div>
+    <div class="result-grid" id="panel-judge" role="tabpanel" tabindex="0" aria-labelledby="tab-judge" hidden><div class="panel result-card"><h3 id="judgeHeading">Questions a judge may ask</h3><p id="judgeDescription">Possible topics only. Your actual questions depend on your case, evidence, and hearing.</p><div class="questions" id="judgeQuestions"></div></div><div class="panel result-card"><h3 id="prepareHeading">Prepare thoughtfully</h3><p id="prepareDescription">Listen to the whole question. If you do not understand, cannot remember, or need a break, tell the court through the interpreter or your lawyer.</p><ul class="checklist"><li><span class="check" aria-hidden="true">01</span><span id="prepareTruth">Answer truthfully. Do not guess or fill in silence.</span></li><li><span class="check" aria-hidden="true">02</span><span id="prepareDiscuss">Discuss errors or inconsistencies with your lawyer.</span></li><li><span class="check" aria-hidden="true">03</span><span id="prepareAsk">Ask counsel about procedure, documents, and interpretation.</span></li></ul></div></div>
+    <div class="result-grid" id="panel-lawyer" role="tabpanel" tabindex="0" aria-labelledby="tab-lawyer" hidden><div class="panel result-card"><h3 id="lawyerHeading">Questions your lawyer may ask</h3><p id="lawyerDescription">Your lawyer may explore difficult details to help prepare you. These prompts are not a script or suggested answers.</p><div class="questions" id="lawyerQuestions"></div></div><div class="panel result-card"><h3 id="counselHeading">Bring uncertainties to counsel</h3><p id="counselDescription">You do not need to resolve every gap alone. Note what you are unsure about and ask your lawyer how to handle it honestly.</p><ul class="checklist"><li><span class="check" aria-hidden="true">+</span><span id="counselDates">Dates or details you remember differently now</span></li><li><span class="check" aria-hidden="true">+</span><span id="counselDocs">Documents you have or cannot find</span></li><li><span class="check" aria-hidden="true">+</span><span id="counselAccess">Language, interpreter, accessibility, or safety concerns</span></li></ul></div></div>
   </section>
+</main>
   <footer>Grounded Prep is a private study aid, not a law firm or a substitute for advice from a qualified immigration lawyer.</footer>
 </div>
 <script>
 const fileInput=document.getElementById("historyFile"), storyText=document.getElementById("storyText"), statusEl=document.getElementById("status"), frenchSpeechFile=document.getElementById("frenchSpeechFile");
 const MAX_FILE_BYTES=5*1024*1024, MAX_TEXT_CHARS=100000;
-let quizCards=[], quizIndex=0, currentTab="story", pdfLibraryPromise, studySentences=[], studyLanguage="en", speechText="", speechLocale="en-US", speechMode="", speechSegments=[], speechSegmentIndex=0, speechRun=0, speechCharsCompleted=0, speechCharactersTotal=0, speechVoices=[], frenchReadRun=0;
+let quizCards=[], quizIndex=0, currentTab="story", pdfLibraryPromise, studySentences=[], studyLanguage="en", speechVoices=[], frenchReadRun=0;
 const judgePrompts=[
 "Please tell me, in your own words, why you are asking for protection.",
 "What happened to you, and when and where did it happen?",
@@ -179,7 +184,8 @@ const resultCopy={
   lawyerHeading:"Questions possibles de votre avocat(e)",lawyerDescription:"Votre avocat(e) peut aborder des détails difficiles pour vous préparer. Ces questions ne sont ni un script ni des réponses suggérées.",counselHeading:"Parlez de vos incertitudes à votre avocat(e)",counselDescription:"Vous n'avez pas à résoudre seul(e) toutes les incertitudes. Notez vos doutes et demandez à votre avocat(e) comment les aborder honnêtement.",counselDates:"Dates ou détails dont votre souvenir a changé",counselDocs:"Documents que vous avez ou ne trouvez pas",counselAccess:"Langue, interprète, accessibilité ou préoccupations de sécurité",sourceSummary:"Consulter un extrait connexe de votre texte",previous:"Carte précédente",next:"Carte suivante"
  }
 };
-function setStatus(message,error=false){statusEl.textContent=message;statusEl.classList.toggle("error",error)}
+const statusAlert=document.createElement("p");statusAlert.className="status error";statusAlert.setAttribute("role","alert");statusAlert.hidden=true;statusEl.after(statusAlert);
+function setStatus(message,error=false){if(error){statusEl.textContent="";statusAlert.hidden=false;statusAlert.textContent=message}else{statusAlert.textContent="";statusAlert.hidden=true;statusEl.textContent=message}}
 function normalizeText(text){return String(text||"").replace(/\r\n?/g,"\n").replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,"").replace(/[ \t]+\n/g,"\n").replace(/\n{3,}/g,"\n\n").trim()}
 function rtfToText(text){return text.replace(/\\par[d]?/gi,"\n").replace(/\\tab/gi," ").replace(/\\'[0-9a-f]{2}/gi,m=>String.fromCharCode(parseInt(m.slice(2),16))).replace(/\\u(-?\d+)\??/g,(_,n)=>String.fromCharCode((Number(n)+65536)%65536)).replace(/\\[a-z]+-?\d* ?/gi,"").replace(/[{}]/g,"").replace(/\\\\/g,"\\")}
 function loadPdfLibrary(){
@@ -187,7 +193,7 @@ function loadPdfLibrary(){
  if(!pdfLibraryPromise)pdfLibraryPromise=new Promise((resolve,reject)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";s.onload=()=>{if(!window.pdfjsLib){reject(new Error("PDF reader failed to load. Paste text from your PDF instead."));return}window.pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";resolve(window.pdfjsLib)};s.onerror=()=>reject(new Error("Could not load PDF reader. Paste text from your PDF instead."));document.head.appendChild(s)});
  return pdfLibraryPromise
 }
-async function extractPdfText(file){const pdfjs=await loadPdfLibrary(),pdf=await pdfjs.getDocument({data:new Uint8Array(await file.arrayBuffer())}).promise,pages=[];for(let i=1;i<=pdf.numPages;i++){const page=await pdf.getPage(i),content=await page.getTextContent();pages.push(content.items.map(item=>item.str||"").join(" "))}return pages.join("\n\n")}
+async function extractPdfText(file){const bytes=new Uint8Array(await file.arrayBuffer());if(String.fromCharCode(...bytes.slice(0,5))!=="%PDF-")throw new Error("That file does not look like a valid PDF.");const pdfjs=await loadPdfLibrary(),pdf=await pdfjs.getDocument({data:bytes,isEvalSupported:false,disableFontFace:true}).promise;if(pdf.numPages>200)throw new Error("That PDF has more than 200 pages. Split it or paste a shorter section.");const pages=[];let total=0;for(let i=1;i<=pdf.numPages;i++){const page=await pdf.getPage(i),content=await page.getTextContent(),t=content.items.map(item=>item.str||"").join(" ");pages.push(t);total+=t.length;if(total>MAX_TEXT_CHARS*2)break}return pages.join("\n\n")}
 async function readDocumentFile(file){
  if(file.size>MAX_FILE_BYTES)throw new Error("That file is over 5 MB. Choose a smaller file.");
  const extension=file.name.toLowerCase().split(".").pop();
@@ -202,131 +208,227 @@ async function readDocumentFile(file){
 }
 fileInput.addEventListener("change",async()=>{const file=fileInput.files&&fileInput.files[0];if(!file)return;document.getElementById("fileName").textContent=file.name;try{if(file.name.toLowerCase().endsWith(".pdf"))setStatus("Reading PDF text in this browser…");const text=await readDocumentFile(file);storyText.value=text;updateCount();setStatus("Text is ready. Check it carefully, then organize your history.")}catch(error){fileInput.value="";setStatus(error instanceof Error?error.message:"Could not read the file. Try pasting its text instead.",true)}});
 function updateCount(){document.getElementById("charCount").textContent=`${storyText.value.length.toLocaleString()} / ${MAX_TEXT_CHARS.toLocaleString()}`}
-function setReaderStatus(message,error=false){const status=document.getElementById("readerStatus");status.textContent=message;status.classList.toggle("error",error)}
-function refreshReaderVoices(){
- const select=document.getElementById("readerVoice");
- if(!window.speechSynthesis){select.innerHTML="<option>Voice playback unavailable</option>";select.disabled=true;document.getElementById("playReaderBtn").disabled=true;return}
- const language=speechLocale.split("-")[0].toLowerCase();
- const available=window.speechSynthesis.getVoices().filter(voice=>voice.localService===true&&voice.lang.toLowerCase().startsWith(language));
- speechVoices=available;
- select.innerHTML="";
- if(!available.length){select.add(new Option(`No local ${language==="fr"?"French":"English"} voice installed`,""));select.disabled=true;document.getElementById("playReaderBtn").disabled=true;return}
- available.forEach((voice,index)=>select.add(new Option(`${voice.name} (${voice.lang})`,String(index))));
- const exact=available.findIndex(voice=>voice.lang.toLowerCase()===speechLocale.toLowerCase());
- select.value=String(exact>=0?exact:0);
- select.disabled=false;
- document.getElementById("playReaderBtn").disabled=!speechText;
-}
-function setReaderSource(text,locale,mode){
- stopReading(false);
- speechText=text;
- speechLocale=locale;
- speechMode=mode;
- speechSegments=splitSpeechText(text);
- speechSegmentIndex=0;
- speechCharsCompleted=0;
- speechCharactersTotal=speechSegments.reduce((sum,part)=>sum+part.length,0);
- document.getElementById("readerProgress").value=0;
- document.getElementById("pauseReaderBtn").disabled=true;
- document.getElementById("stopReaderBtn").disabled=true;
- refreshReaderVoices();
- if(!speechVoices.length)setReaderStatus(`No locally installed ${locale.startsWith("fr")?"French":"English"} voice is available. Install an offline voice in your device settings to keep personal text on this device.`,true);
-}
-function splitSpeechText(text){
- const words=text.match(/\S+/g)||[],chunks=[];
- let current="";
- words.forEach(word=>{
-  if(current&&current.length+word.length+1>220){chunks.push(current);current=word}
-  else current=current?`${current} ${word}`:word;
-  while(current.length>220){chunks.push(current.slice(0,220));current=current.slice(220)}
- });
- if(current)chunks.push(current);
+function setReaderStatus(message,error=false){const s=document.getElementById("readerStatus");if(s.textContent!==message)s.textContent=message;s.classList.toggle("error",error)}
+const reader={allowOnline:false,builtin:null,builtinProbed:false,builtinReady:false,engine:"",audio:null,synthCache:{},state:"idle",text:"",locale:"en-US",mode:"",chunks:[],spans:[],currentSpan:null,index:0,charInChunk:0,token:0,utterance:null,rate:1,voiceURI:{},sleepAt:0,lastEventAt:0,watchdog:0,lastPct:-1};
+const READER_MAX_CHUNK=200,rEl=id=>document.getElementById(id);
+const normLang=l=>String(l||"").replace(/_/g,"-").toLowerCase();
+const langKey=()=>reader.locale.slice(0,2).toLowerCase();
+const langName=()=>langKey()==="fr"?"French":"English";
+function splitSpeechText(text,locale="en-US"){
+ const chunks=[];
+ const push=(a,b)=>{while(a<b&&/\s/.test(text[a]))a++;while(b>a&&/\s/.test(text[b-1]))b--;if(b>a)chunks.push({start:a,end:b,text:text.slice(a,b)})};
+ const pushSentence=(a,b)=>{
+  while(b-a>READER_MAX_CHUNK){
+   const slice=text.slice(a,a+READER_MAX_CHUNK);let cut=-1;
+   for(const re of[/[,;:)–—]\s/g,/\s/g]){let m;while((m=re.exec(slice)))if(m.index>=60)cut=m.index+1;if(cut>0)break}
+   if(cut<=0)cut=READER_MAX_CHUNK;
+   push(a,a+cut);a+=cut;
+  }
+  push(a,b);
+ };
+ if(window.Intl&&Intl.Segmenter){for(const s of new Intl.Segmenter(locale,{granularity:"sentence"}).segment(text))pushSentence(s.index,s.index+s.segment.length)}
+ else{const re=/[^.!?…\n]+(?:[.!?…]+["'’”»)\]]*|\n+|$)/g;let m;while((m=re.exec(text)))pushSentence(m.index,m.index+m[0].length)}
  return chunks;
 }
-function updateReaderProgress(charIndex=0){
- const current=speechSegments[speechSegmentIndex]||"",fraction=current.length?Math.max(0,Math.min(1,charIndex/current.length)):0;
- const value=speechCharactersTotal?((speechCharsCompleted+fraction*current.length)/speechCharactersTotal)*100:0;
- document.getElementById("readerProgress").value=Math.max(0,Math.min(100,value));
+function renderReaderText(){
+ const box=rEl("readerText");box.textContent="";reader.spans=[];reader.currentSpan=null;box.lang=langKey();
+ const frag=document.createDocumentFragment();let pos=0;
+ reader.chunks.forEach((c,i)=>{if(c.start>pos)frag.append(reader.text.slice(pos,c.start));const s=document.createElement("span");s.className="reader-chunk";s.dataset.i=String(i);s.textContent=c.text;reader.spans.push(s);frag.append(s);pos=c.end});
+ if(pos<reader.text.length)frag.append(reader.text.slice(pos));
+ box.append(frag);box.hidden=!reader.chunks.length;box.scrollTop=0;
 }
-function speakNextChunk(run){
- if(run!==speechRun)return;
- if(speechSegmentIndex>=speechSegments.length){
-  document.getElementById("readerProgress").value=100;
-  document.getElementById("pauseReaderBtn").disabled=true;
-  document.getElementById("stopReaderBtn").disabled=true;
-  setReaderStatus("Finished reading.");
-  return;
+function highlightReaderChunk(scroll=true){
+ if(reader.currentSpan){reader.currentSpan.classList.remove("current");reader.currentSpan.removeAttribute("aria-current")}
+ const el=reader.state==="idle"?null:reader.spans[reader.index];reader.currentSpan=el||null;
+ if(!el)return;
+ el.classList.add("current");el.setAttribute("aria-current","true");
+ if(!scroll)return;
+ const box=rEl("readerText"),top=el.offsetTop,bottom=top+el.offsetHeight;
+ if(top<box.scrollTop||bottom>box.scrollTop+box.clientHeight)box.scrollTo({top:Math.max(0,top-box.clientHeight/3),behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+}
+function updateReaderProgress(){
+ const total=reader.text.length,c=reader.chunks[reader.index];
+ const pos=reader.state==="ended"?total:c?c.start+Math.min(reader.charInChunk,c.text.length):0;
+ const exact=total?Math.max(0,Math.min(100,pos/total*100)):0,pct=Math.round(exact),bar=rEl("readerProgress");
+ bar.firstElementChild.style.width=`${exact}%`;
+ if(pct!==reader.lastPct){reader.lastPct=pct;bar.setAttribute("aria-valuenow",String(pct));bar.setAttribute("aria-valuetext",reader.chunks.length?`${pct}% read, sentence ${Math.min(reader.index+1,reader.chunks.length)} of ${reader.chunks.length}`:"Nothing loaded")}
+ rEl("readerPosition").textContent=reader.chunks.length?`Sentence ${Math.min(reader.index+1,reader.chunks.length)} of ${reader.chunks.length}`:"";
+}
+function updateReaderButtons(){
+ const ok=reader.chunks.length>0&&canSpeak(),s=reader.state,focused=document.activeElement;
+ rEl("playReaderBtn").disabled=!ok||s==="playing";
+ rEl("playReaderBtn").textContent=s==="paused"?"Resume":"Play";
+ rEl("pauseReaderBtn").disabled=s!=="playing";
+ rEl("stopReaderBtn").disabled=!["playing","paused","error"].includes(s);
+ rEl("readerPrevBtn").disabled=!ok;
+ rEl("readerNextBtn").disabled=!ok||reader.index>=reader.chunks.length-1;
+ if(focused&&focused.disabled){const alt={playReaderBtn:"pauseReaderBtn",pauseReaderBtn:"playReaderBtn",stopReaderBtn:"playReaderBtn",readerNextBtn:"readerPrevBtn",readerPrevBtn:"playReaderBtn"}[focused.id];const target=alt&&!rEl(alt).disabled?rEl(alt):document.querySelector(".reader-player");target.focus()}
+}
+const READER_MESSAGES={playing:()=>{const v=currentReaderVoice();return`Reading your ${langName()} document aloud.${v&&v.localService!==true?" This is an online voice, so your text may leave this device.":""}`},paused:()=>"Paused. Press Resume to continue from the highlighted sentence.",idle:()=>"Reading stopped.",ended:()=>"Finished reading."};
+function setReaderState(state,message){
+ const changed=state!==reader.state;reader.state=state;updateReaderButtons();
+ if(typeof message==="string")setReaderStatus(message,state==="error");
+ else if(message===undefined&&changed&&READER_MESSAGES[state])setReaderStatus(READER_MESSAGES[state]());
+ clearInterval(reader.watchdog);
+ if(state==="playing")reader.watchdog=setInterval(readerWatchdog,1000);
+}
+function allReaderVoices(){if(!window.speechSynthesis)return[];const k=langKey();return window.speechSynthesis.getVoices().filter(v=>normLang(v.lang).split("-")[0]===k)}
+function localReaderVoices(){const all=allReaderVoices(),local=all.filter(v=>v.localService===true);return local.length||!reader.allowOnline?local:all}
+function noVoiceMessage(){return allReaderVoices().length?`No offline ${langName()} voice is installed. To listen now, tick “Allow an online voice” below (your text may be sent to your browser’s speech provider), or install an offline voice (see “How to install a French voice” below).`:`No ${langName()} voice is available in this browser. Try a current Chrome, Edge, or Safari, or install a ${langName()} voice in your device settings.`}
+const BUILTIN_ID="builtin-fr";
+const hasBuiltin=()=>langKey()==="fr"&&!!reader.builtin;
+const usingBuiltin=()=>hasBuiltin()&&rEl("readerVoice").value===BUILTIN_ID;
+const canSpeak=()=>speechVoices.length>0||hasBuiltin();
+async function probeBuiltinVoice(){
+ if(reader.builtinProbed)return;reader.builtinProbed=true;
+ if(!/^https?:$/.test(location.protocol))return;
+ try{const m=await import("./piper/engine.mjs");
+  if(m&&typeof m.synth==="function"){reader.builtin=m;refreshReaderVoices();if(reader.chunks.length&&reader.state==="idle"&&langKey()==="fr")setReaderStatus("Built-in French voice found. Press Play to listen. Your text stays on this device.")}
+ }catch(e){}
+}
+async function ensureBuiltinReady(alive){
+ if(reader.builtinReady)return;
+ if(typeof reader.builtin.ready==="function"){
+  let last=-1;setReaderStatus("Preparing the built-in French voice. This large one-time download happens only on first use. Your text is not sent anywhere.");
+  await reader.builtin.ready(f=>{if(!alive())return;const pct=Math.floor(f*10)*10;if(pct!==last){last=pct;setReaderStatus(`Preparing the built-in French voice: ${pct}%`)}});
  }
- const utterance=new SpeechSynthesisUtterance(speechSegments[speechSegmentIndex]),voice=speechVoices[Number(document.getElementById("readerVoice").value)];
- utterance.lang=voice?voice.lang:speechLocale;
- utterance.rate=Number(document.getElementById("readerRate").value);
- if(voice)utterance.voice=voice;
- utterance.onboundary=event=>{if(run===speechRun)updateReaderProgress(event.charIndex||0)};
- utterance.onend=()=>{if(run!==speechRun)return;speechCharsCompleted+=speechSegments[speechSegmentIndex].length;speechSegmentIndex++;updateReaderProgress();speakNextChunk(run)};
- utterance.onerror=event=>{
-  if(run!==speechRun||event.error==="canceled")return;
-  speechRun++;
-  document.getElementById("pauseReaderBtn").disabled=true;
-  document.getElementById("stopReaderBtn").disabled=true;
-  setReaderStatus(`Voice playback stopped: ${event.error||"the browser reported an error"}.`,true);
+ reader.builtinReady=true;
+}
+function speakBuiltin(token,alive){
+ reader.engine="builtin";reader.charInChunk=0;
+ setReaderState("playing");updateReaderProgress();highlightReaderChunk();
+ const get=i=>{const c=reader.chunks[i];if(!c)return null;return reader.synthCache[i]||(reader.synthCache[i]=Promise.resolve(reader.builtin.synth(c.text)))};
+ const fail=err=>{if(!alive())return;reader.token++;reader.synthCache={};setReaderState("error",`The built-in French voice stopped: ${err&&err.message?err.message:"it could not start"}. Press Play to retry, or choose another voice.`)};
+ ensureBuiltinReady(alive).then(()=>{if(!alive())return;setReaderStatus(READER_MESSAGES.playing());return get(reader.index)}).then(blob=>{
+  if(!alive()||!blob)return;
+  const url=URL.createObjectURL(blob),a=new Audio(url);a.playbackRate=reader.rate;reader.audio=a;
+  a.onended=()=>{URL.revokeObjectURL(url);if(!alive())return;delete reader.synthCache[reader.index];reader.index++;reader.charInChunk=0;speakNextChunk()};
+  a.onerror=()=>{URL.revokeObjectURL(url);fail(new Error("the audio could not be played"))};
+  const next=get(reader.index+1);if(next)next.catch(()=>{});
+  return a.play().catch(e=>{if(!alive())return;reader.token++;setReaderState("paused","Your browser blocked audio. Press Resume to continue.")});
+ }).catch(fail);
+}
+function currentReaderVoice(){if(usingBuiltin())return null;return speechVoices.find(v=>v.voiceURI===rEl("readerVoice").value)||speechVoices[0]||null}
+function refreshReaderVoices(){
+ const select=rEl("readerVoice");
+ if(!window.speechSynthesis){select.innerHTML="<option>Voice playback unavailable</option>";select.disabled=true;speechVoices=[];updateReaderButtons();return}
+ const list=localReaderVoices(),k=langKey(),sig=k+"|"+(reader.allowOnline?"o":"l")+(hasBuiltin()?"b":"")+"|"+list.map(v=>v.voiceURI).join("|");
+ speechVoices=list;
+ if(select.dataset.sig!==sig){
+  select.dataset.sig=sig;select.innerHTML="";
+  if(hasBuiltin())select.add(new Option("Built-in French voice (natural, stays on this device)",BUILTIN_ID));
+  if(!list.length&&!hasBuiltin())select.add(new Option(`No offline ${langName()} voice installed`,""));
+  list.forEach(v=>select.add(new Option(`${v.name} (${v.lang})${v.localService===true?"":" – online"}`,v.voiceURI)));
+  if(list.length){const pick=list.find(v=>v.voiceURI===reader.voiceURI[k])||list.find(v=>normLang(v.lang)===normLang(reader.locale))||list.find(v=>v.default)||list[0];select.value=pick.voiceURI}
+  if(hasBuiltin()&&reader.voiceURI[k]!==undefined&&reader.voiceURI[k]!==BUILTIN_ID&&list.some(v=>v.voiceURI===reader.voiceURI[k]))select.value=reader.voiceURI[k];else if(hasBuiltin())select.value=BUILTIN_ID;
+ }
+ select.disabled=!(list.length||hasBuiltin());updateReaderButtons();
+}
+function cancelSpeech(){reader.token++;reader.utterance=null;if(reader.audio){try{reader.audio.onended=null;reader.audio.onerror=null;reader.audio.pause()}catch(e){}reader.audio=null}if(window.speechSynthesis){window.speechSynthesis.resume();window.speechSynthesis.cancel()}}
+function speakNextChunk(){
+ const token=++reader.token,alive=()=>token===reader.token;
+ if(reader.index>=reader.chunks.length){reader.charInChunk=0;setReaderState("ended");updateReaderProgress();highlightReaderChunk(false);return}
+ if(reader.sleepAt&&Date.now()>=reader.sleepAt){reader.sleepAt=0;rEl("readerSleep").value="0";setReaderState("paused","Sleep timer ended. Press Resume to continue.");highlightReaderChunk();return}
+ if(usingBuiltin()){speakBuiltin(token,alive);return}
+ reader.engine="speech";
+ const chunk=reader.chunks[reader.index],u=new SpeechSynthesisUtterance(chunk.text),voice=currentReaderVoice();
+ if(voice){u.voice=voice;u.lang=normLang(voice.lang)}else u.lang=reader.locale;
+ u.rate=reader.rate;
+ u.onstart=()=>{if(alive())reader.lastEventAt=Date.now()};
+ u.onboundary=e=>{if(!alive())return;reader.lastEventAt=Date.now();reader.charInChunk=e.charIndex||0;updateReaderProgress()};
+ u.onend=()=>{if(!alive())return;reader.index++;reader.charInChunk=0;speakNextChunk()};
+ u.onerror=e=>{
+  if(!alive()||e.error==="canceled")return;
+  reader.token++;reader.utterance=null;
+  if(e.error==="interrupted"){setReaderState("paused","Playback was interrupted by the device. Press Resume to continue.");return}
+  setReaderState("error",`Voice playback stopped: ${e.error||"the browser reported an error"}. Press Play to retry this sentence.`);
  };
- window.speechSynthesis.speak(utterance);
- document.getElementById("pauseReaderBtn").disabled=false;
- document.getElementById("stopReaderBtn").disabled=false;
- setReaderStatus(speechMode==="fr"?"Reading your French document aloud…":"Reading your English document aloud…");
+ reader.utterance=u;reader.charInChunk=0;reader.lastEventAt=Date.now();
+ setReaderState("playing");updateReaderProgress();highlightReaderChunk();
+ window.speechSynthesis.speak(u);
+}
+function readerWatchdog(){
+ if(reader.state!=="playing"||reader.engine==="builtin"||document.hidden||!window.speechSynthesis)return;
+ if(window.speechSynthesis.speaking||window.speechSynthesis.pending||Date.now()-reader.lastEventAt<2000)return;
+ reader.index++;reader.charInChunk=0;speakNextChunk();
 }
 function playReading(){
- if(!speechText){setReaderStatus("Choose English history or upload a French document first.",true);return}
- if(!window.speechSynthesis||!("SpeechSynthesisUtterance" in window)){setReaderStatus("Voice reading is not supported by this browser. Try a current version of Chrome, Edge, or Safari.",true);return}
+ if(!reader.chunks.length){setReaderStatus("Choose English history or upload a French document first.",true);return}
+ if(!usingBuiltin()&&(!window.speechSynthesis||!("SpeechSynthesisUtterance" in window))){setReaderStatus("Voice reading is not supported by this browser. Try a current version of Chrome, Edge, or Safari.",true);return}
+ if(reader.state==="playing")return;
  refreshReaderVoices();
- if(!speechVoices.length){setReaderStatus(`No locally installed ${speechLocale.startsWith("fr")?"French":"English"} voice is available. Install an offline voice in your device settings, then try again.`,true);return}
- if(window.speechSynthesis.paused){window.speechSynthesis.resume();document.getElementById("pauseReaderBtn").disabled=false;document.getElementById("stopReaderBtn").disabled=false;setReaderStatus("Reading resumed.");return}
- if(window.speechSynthesis.speaking)return;
- if(speechSegmentIndex>=speechSegments.length){speechSegmentIndex=0;speechCharsCompleted=0;document.getElementById("readerProgress").value=0}
- speechRun++;
- speakNextChunk(speechRun);
+ if(!canSpeak()){setReaderStatus(noVoiceMessage(),true);return}
+ if(reader.state==="ended"||reader.index>=reader.chunks.length)reader.index=0;
+ if(reader.audio||(window.speechSynthesis&&(window.speechSynthesis.speaking||window.speechSynthesis.paused)))cancelSpeech();
+ speakNextChunk();
 }
+function pauseReading(message){if(reader.state!=="playing")return;cancelSpeech();reader.charInChunk=0;updateReaderProgress();setReaderState("paused",message)}
 function stopReading(showStatus=true){
- speechRun++;
- if(window.speechSynthesis)window.speechSynthesis.cancel();
- speechSegmentIndex=0;
- speechCharsCompleted=0;
- document.getElementById("readerProgress").value=0;
- document.getElementById("pauseReaderBtn").disabled=true;
- document.getElementById("stopReaderBtn").disabled=true;
- document.getElementById("playReaderBtn").disabled=!speechText||!speechVoices.length;
- if(showStatus)setReaderStatus("Reading stopped.");
+ cancelSpeech();reader.index=0;reader.charInChunk=0;reader.sleepAt=0;
+ const sleep=rEl("readerSleep");if(sleep)sleep.value="0";
+ setReaderState("idle",showStatus?"Reading stopped.":null);updateReaderProgress();highlightReaderChunk(false);
 }
-storyText.addEventListener("input",()=>{updateCount();if(speechMode==="en"){speechText="";speechMode="";speechSegments=[];speechCharactersTotal=0;stopReading(false);setReaderStatus("English text changed. Choose “Read for me in English” to start again.")}});
-document.getElementById("readEnglishBtn").addEventListener("click",()=>{
- const text=normalizeText(storyText.value);
- if(!text){setReaderStatus("Add or upload English history above before listening.",true);storyText.focus();return}
- setReaderSource(text,"en-US","en");
- playReading();
-});
-document.getElementById("playReaderBtn").addEventListener("click",playReading);
-document.getElementById("pauseReaderBtn").addEventListener("click",()=>{
- if(!window.speechSynthesis||!window.speechSynthesis.speaking){setReaderStatus("There is no active reading to pause.",true);return}
- window.speechSynthesis.pause();
- document.getElementById("pauseReaderBtn").disabled=true;
- setReaderStatus("Reading paused. Press Play to continue.");
-});
-document.getElementById("stopReaderBtn").addEventListener("click",()=>stopReading());
-document.getElementById("readerRate").addEventListener("input",event=>{document.getElementById("readerRateValue").textContent=`${Number(event.target.value).toFixed(2).replace(/0$/,"")}×`});
-if(window.speechSynthesis)window.speechSynthesis.addEventListener("voiceschanged",()=>{refreshReaderVoices();if(speechText&&speechVoices.length)setReaderStatus("A local voice is available. Press Play to listen.")});
+function seekReading(i,autoplay=false){
+ if(!reader.chunks.length)return;
+ i=Math.max(0,Math.min(reader.chunks.length-1,i));
+ const wasPlaying=reader.state==="playing",live=!!window.speechSynthesis&&(window.speechSynthesis.speaking||window.speechSynthesis.pending);
+ cancelSpeech();reader.index=i;reader.charInChunk=0;
+ if(wasPlaying){if(live){const t=reader.token;setTimeout(()=>{if(t===reader.token)speakNextChunk()},60)}else speakNextChunk();return}
+ reader.state="paused";
+ if(autoplay){playReading();return}
+ setReaderState("paused",`Ready at sentence ${i+1} of ${reader.chunks.length}. Press Resume.`);updateReaderProgress();highlightReaderChunk();
+}
+function skipReading(delta){seekReading((reader.state==="ended"?reader.chunks.length:reader.index)+delta)}
+function setReaderSource(text,locale,mode){
+ stopReading(false);
+ reader.text=normalizeText(text);reader.locale=locale;reader.mode=mode;
+ reader.chunks=splitSpeechText(reader.text,locale);reader.lastPct=-1;
+ renderReaderText();refreshReaderVoices();updateReaderProgress();
+ if(langKey()==="fr")probeBuiltinVoice();
+ if(!canSpeak())setReaderStatus(noVoiceMessage(),true);
+}
+function clearReaderSource(){stopReading(false);reader.text="";reader.mode="";reader.chunks=[];reader.lastPct=-1;renderReaderText();updateReaderProgress();updateReaderButtons()}
+storyText.addEventListener("input",()=>{updateCount();if(reader.mode==="en"){clearReaderSource();setReaderStatus("English text changed. Choose “Read for me in English” to start again.")}});
+rEl("readEnglishBtn").addEventListener("click",()=>{const text=normalizeText(storyText.value);if(!text){setReaderStatus("Add or upload English history above before listening.",true);storyText.focus();return}setReaderSource(text,"en-US","en");playReading()});
+rEl("playReaderBtn").addEventListener("click",playReading);
+rEl("pauseReaderBtn").addEventListener("click",()=>pauseReading());
+rEl("stopReaderBtn").addEventListener("click",()=>stopReading());
+rEl("readerPrevBtn").addEventListener("click",()=>skipReading(-1));
+rEl("readerNextBtn").addEventListener("click",()=>skipReading(1));
+rEl("readerVoice").addEventListener("change",e=>{reader.voiceURI[langKey()]=e.target.value;if(reader.state==="playing")seekReading(reader.index)});
+const fmtRate=r=>`${r.toFixed(2).replace(/0$/,"")}×`;
+rEl("readerRate").addEventListener("input",e=>{reader.rate=Number(e.target.value);const label=fmtRate(reader.rate);rEl("readerRateValue").textContent=label;e.target.setAttribute("aria-valuetext",`${label.replace("×","")} times speed`)});
+rEl("readerRate").addEventListener("change",()=>{if(reader.state==="playing")seekReading(reader.index)});
+rEl("readerAllowOnline").addEventListener("change",e=>{reader.allowOnline=e.target.checked;if(reader.state!=="idle")stopReading(false);refreshReaderVoices();if(!e.target.checked){setReaderStatus(speechVoices.length?"Online voices are off. Offline voices only.":noVoiceMessage(),!speechVoices.length);return}if(speechVoices.length&&reader.chunks.length)setReaderStatus("Online voice ready. Press Play. Your text may be sent to your browser\u2019s speech provider.");else if(!speechVoices.length)setReaderStatus(noVoiceMessage(),true)});
+rEl("readerSleep").addEventListener("change",e=>{const m=Number(e.target.value);reader.sleepAt=m?Date.now()+m*60000:0;setReaderStatus(m?`Sleep timer set: reading pauses after ${m} minutes.`:"Sleep timer off.")});
+rEl("readerText").addEventListener("click",e=>{const s=e.target.closest(".reader-chunk");if(s&&!String(getSelection()))seekReading(Number(s.dataset.i),true)});
+rEl("readerProgress").addEventListener("click",e=>{if(!reader.chunks.length)return;const r=e.currentTarget.getBoundingClientRect(),pos=(e.clientX-r.left)/r.width*reader.text.length;const i=reader.chunks.findIndex(c=>c.end>=pos);seekReading(i<0?reader.chunks.length-1:i,reader.state==="playing")});
+function readerKeys(e){
+ if(e.target!==e.currentTarget||e.altKey||e.ctrlKey||e.metaKey)return;
+ const toggle=()=>reader.state==="playing"?pauseReading():playReading();
+ const map={" ":toggle,k:toggle,K:toggle,ArrowLeft:()=>skipReading(-1),ArrowRight:()=>skipReading(1),Home:()=>seekReading(0),Escape:()=>stopReading()};
+ if(map[e.key]&&reader.chunks.length){e.preventDefault();map[e.key]()}
+}
+rEl("readerText").addEventListener("keydown",readerKeys);
+document.querySelector(".reader-player").addEventListener("keydown",readerKeys);
+if(window.speechSynthesis)window.speechSynthesis.addEventListener("voiceschanged",()=>{const had=speechVoices.length;refreshReaderVoices();if(!had&&speechVoices.length&&reader.chunks.length&&reader.state==="idle")setReaderStatus("A local voice is available. Press Play to listen.")});
+addEventListener("pagehide",()=>{if(reader.state!=="idle")stopReading(false)});
+addEventListener("pageshow",e=>{if(e.persisted&&reader.state==="playing")setReaderState("paused")});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&reader.state==="playing")setTimeout(()=>{if(reader.state==="playing"&&window.speechSynthesis&&!window.speechSynthesis.speaking&&!window.speechSynthesis.pending)pauseReading("Playback was interrupted while the page was hidden. Press Resume to continue.")},400)});
 refreshReaderVoices();
+updateReaderProgress();
 frenchSpeechFile.addEventListener("change",async()=>{
  const file=frenchSpeechFile.files&&frenchSpeechFile.files[0];
  if(!file)return;
  const run=++frenchReadRun;
  document.getElementById("frenchSpeechFileName").textContent=file.name;
- speechText="";speechMode="";speechSegments=[];speechCharactersTotal=0;stopReading(false);
+ clearReaderSource();
  setReaderStatus(file.name.toLowerCase().endsWith(".pdf")?"Reading French PDF text in this browser…":"Reading French text in this browser…");
  try{
   const text=await readDocumentFile(file);
   if(run!==frenchReadRun)return;
   setReaderSource(text,"fr-FR","fr");
-  if(speechVoices.length)setReaderStatus("French text is ready. Press Play to hear it in French. It has not been translated.");
+  if(canSpeak())playReading();
  }catch(error){
   if(run!==frenchReadRun)return;
   frenchSpeechFile.value="";
@@ -334,35 +436,35 @@ frenchSpeechFile.addEventListener("change",async()=>{
   setReaderStatus(error instanceof Error?error.message:"Could not read the file. Try a text-based PDF or paste text into the English history field.",true);
  }
 });
-function sentencesFrom(text){return text.split(/(?<=[.!?])\s+|\n+/).map(s=>s.replace(/^[\s•*\-\d.)]+/,"").trim()).filter(s=>s.length>=24)}
+function sentencesFrom(text){return text.split(/(?<=[.!?])\s+|\n+/).map(s=>s.replace(/^[\s•*\-\d.)]+/,"").trim()).filter(s=>s.length>=24).map(s=>s.slice(0,1000))}
 function findDate(s){const m=s.match(/\b(?:\d{1,2}[/-]\d{1,2}[/-](?:\d{2}|\d{4})|\d{4}[/-]\d{1,2}[/-]\d{1,2}|(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:,\s*\d{4})?|\b(?:19|20)\d{2}\b)\b/i);return m?m[0]:""}
 function displayDate(date){if(studyLanguage!=="fr")return date;const months={january:"janvier",february:"février",march:"mars",april:"avril",may:"mai",june:"juin",july:"juillet",august:"août",september:"septembre",october:"octobre",november:"novembre",december:"décembre"},match=date.match(/^([A-Za-z]+)\s+(\d{1,2})(,\s*\d{4})?$/);return match&&months[match[1].toLowerCase()]?`${match[2]} ${months[match[1].toLowerCase()]}${match[3]?` ${match[3].trim().replace(/^,\s*/,"")}`:""}`:date}
 function categorize(s){const x=s.toLowerCase();if(/fear|afraid|return|threat|kill|hurt|harm/.test(x))return"Fear or safety";if(/police|government|authority|report|protection|help/.test(x))return"Seeking help";if(/arriv|depart|travel|border|airport|visa|entered|left the country/.test(x))return"Travel or arrival";if(/family|mother|father|brother|sister|child|husband|wife|partner/.test(x))return"Family";return"Other"}
 function displayTopic(topic){if(studyLanguage!=="fr")return topic;return({"fear or safety":"peur ou sécurité","seeking help":"demande d'aide","travel or arrival":"voyage ou arrivée","family":"famille","other":"autres éléments"})[topic]||topic}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function makeQuiz(sentences){return sentences.map((text,index)=>({text,index,score:(findDate(text)?5:0)+(/because|after|before|when|then|reported|threat|arrest|attack|fear|left|arrived|police/i.test(text)?2:0)+Math.min(text.length/300,1)})).sort((a,b)=>b.score-a.score||a.index-b.index).slice(0,8).sort((a,b)=>a.index-b.index).map((item,i)=>({text:item.text,date:findDate(item.text),topic:categorize(item.text).toLowerCase(),index:i}))}
-function renderFacts(sentences){const copy=resultCopy[studyLanguage],dated=sentences.map(text=>({text,date:findDate(text)})).filter(item=>item.date),list=dated.length?dated.slice(0,12).map(item=>({...item,date:displayDate(item.date)})):sentences.slice(0,8).map((text,i)=>({text,date:copy.passage(i)}));document.getElementById("facts").innerHTML=list.length?list.map(item=>`<div class="fact"><span class="fact-date">${escapeHtml(item.date)}</span><span class="fact-copy">${escapeHtml(item.text)}</span></div>`).join(""):`<div class="empty-state">${escapeHtml(copy.emptyFacts)}</div>`}
-function renderQuiz(){const copy=resultCopy[studyLanguage],q=document.getElementById("quizQuestion"),a=document.getElementById("quizAnswer"),reveal=document.getElementById("revealBtn");if(!quizCards.length){q.textContent=copy.emptyQuiz;a.hidden=false;document.getElementById("quizAnswerText").textContent=copy.emptyAnswer;document.getElementById("quizLabel").textContent=copy.recallCard;document.getElementById("quizPosition").textContent="0 / 0";document.getElementById("quizProgress").style.width="0%";reveal.disabled=true;document.getElementById("prevBtn").disabled=true;document.getElementById("nextBtn").disabled=true;return}const card=quizCards[quizIndex];q.textContent=card.date?copy.recallQuestion(displayDate(card.date)):copy.topicQuestion(displayTopic(card.topic));document.getElementById("quizAnswerText").textContent=card.text;a.hidden=true;reveal.textContent=copy.reveal;reveal.disabled=false;document.getElementById("quizLabel").textContent=card.date?`${copy.moment} ${quizIndex+1} · ${displayDate(card.date)}`:`${copy.recallCard} ${quizIndex+1}`;document.getElementById("quizPosition").textContent=`${quizIndex+1} / ${quizCards.length}`;document.getElementById("quizProgress").style.width=`${(quizIndex+1)/quizCards.length*100}%`;document.getElementById("prevBtn").disabled=quizCards.length<2;document.getElementById("nextBtn").disabled=quizCards.length<2}
+function renderFacts(sentences){const copy=resultCopy[studyLanguage],dated=sentences.map(text=>({text,date:findDate(text)})).filter(item=>item.date),list=dated.length?dated.slice(0,12).map(item=>({...item,date:displayDate(item.date)})):sentences.slice(0,8).map((text,i)=>({text,date:copy.passage(i)}));document.getElementById("facts").innerHTML=list.length?list.map(item=>`<div class="fact"><span class="fact-date">${escapeHtml(item.date)}</span><span class="fact-copy" lang="en">${escapeHtml(item.text)}</span></div>`).join(""):`<div class="empty-state">${escapeHtml(copy.emptyFacts)}</div>`}
+function renderQuiz(){const copy=resultCopy[studyLanguage],q=document.getElementById("quizQuestion"),a=document.getElementById("quizAnswer"),reveal=document.getElementById("revealBtn");if(!quizCards.length){q.textContent=copy.emptyQuiz;a.hidden=false;document.getElementById("quizAnswerText").textContent=copy.emptyAnswer;document.getElementById("quizLabel").textContent=copy.recallCard;document.getElementById("quizAnswerText").lang=studyLanguage;document.getElementById("quizPosition").textContent="0 / 0";document.getElementById("quizProgress").style.width="0%";reveal.disabled=true;document.getElementById("prevBtn").disabled=true;document.getElementById("nextBtn").disabled=true;return}const card=quizCards[quizIndex];q.textContent=card.date?copy.recallQuestion(displayDate(card.date)):copy.topicQuestion(displayTopic(card.topic));document.getElementById("quizAnswerText").lang="en";document.getElementById("quizAnswerText").textContent=card.text;a.hidden=true;reveal.textContent=copy.reveal;reveal.setAttribute("aria-expanded","false");reveal.disabled=false;document.getElementById("quizLabel").textContent=card.date?`${copy.moment} ${quizIndex+1} · ${displayDate(card.date)}`:`${copy.recallCard} ${quizIndex+1}`;document.getElementById("quizPosition").textContent=studyLanguage==="fr"?`Carte ${quizIndex+1} sur ${quizCards.length}`:`Card ${quizIndex+1} of ${quizCards.length}`;document.getElementById("quizProgress").style.width=`${(quizIndex+1)/quizCards.length*100}%`;document.getElementById("prevBtn").disabled=quizCards.length<2;document.getElementById("nextBtn").disabled=quizCards.length<2}
 function relevantQuestionPassage(id,index,sentences){
  const patterns=id==="judgeQuestions"?[
-  [[/(?=.*\b(?:asylum|protection|refugee|persecution|fear|afraid|return|harm|threat)\b)(?=.*\b(?:because|reason|fear|afraid|persecut\w*|harm\w*|threat\w*|return)\b)/i]],
+  [[/^(?=.*\b(?:asylum|protection|refugee|persecution|fear|afraid|return|harm|threat)\b)(?=.*\b(?:because|reason|fear|afraid|persecut\w*|harm\w*|threat\w*|return)\b)/i]],
   [[/\b(?:attack(?:ed)?|threat(?:ened)?|arrest(?:ed)?|detain(?:ed)?|incident|assault(?:ed)?|injur(?:ed|y)|beat(?:en)?|abduct(?:ed)?|kidnap(?:ped)?)\b/i]],
   [[/\b(?:police|officer|soldier|government|militia|group|neighbor|neighbour|official|agent|attacker|perpetrator|named|identified)\b/i]],
-  [[/(?=.*\b(?:target(?:ed)?|because|reason|threat\w*|attack\w*|harm\w*|persecut\w*)\b)(?=.*\b(?:said|told|called|asked|target(?:ed)?|because|reason|political|relig|race|ethnic|activis|opinion|group)\w*\b)/i]],
+  [[/^(?=.*\b(?:target(?:ed)?|because|reason|threat\w*|attack\w*|harm\w*|persecut\w*)\b)(?=.*\b(?:said|told|called|asked|target(?:ed)?|because|reason|political|relig|race|ethnic|activis|opinion|group)\w*\b)/i]],
   [[/\b(?:sought help|asked for help|reported|filed a complaint|requested protection|sought protection|went to (?:the )?police|asked (?:the )?authorit(?:y|ies))\b/i]],
   [[/\b(?:relocat(?:e|ed|ion)|considered moving|considered relocating|elsewhere|another city|other region|internal flight|moved to (?:another|a different) (?:city|region|area))\b/i]],
   [[/\b(?:left (?:my|the) country|depart(?:ed|ure)?|travel(?:ed|led)?|journey|crossed the border|arriv(?:ed|al)|entered the country|fled|escaped)\b/i],[/\bleft [A-Z][A-Za-z'-]{2,}\b/]],
   [[/^(?!.*\bif\b.{0,40}\breturn(?:ed)?\b).*\b(?:returned to (?:my|the) country|went back to (?:my|the) country|visited (?:my|the) country|travelled to (?:my|the) country|traveled to (?:my|the) country)\b/i]],
-  [[/(?=.*\b(?:fear|afraid|scared|worry|threat\w*)\b)(?=.*\b(?:return|returned|back|country|harm|hurt|kill|danger|unsafe)\b)/i]],
-  [[/(?=.*\b(?:correct|clarif|discrepan|inconsisten|contradict|different|incorrect|change)\w*\b)(?=.*\b(?:application|testimony|statement|form|document)\b)/i]],
+  [[/^(?=.*\b(?:fear|afraid|scared|worry|threat\w*)\b)(?=.*\b(?:return|returned|back|country|harm|hurt|kill|danger|unsafe)\b)/i]],
+  [[/^(?=.*\b(?:correct|clarif|discrepan|inconsisten|contradict|different|incorrect|change)\w*\b)(?=.*\b(?:application|testimony|statement|form|document)\b)/i]],
   [[/\b(?:document|record|photo|photograph|evidence|witness|report|letter|certificate|medical|receipt)\w*\b/i]]
  ]:[
   [[/\b(?:19|20)\d{2}\b|\b\d{1,2}[/-]\d{1,2}[/-]\d{2,4}\b|\b(?:january|february|march|april|may|june|july|august|september|october|november|december)\b/i]],
-  [[/(?=.*\b(?:not sure|uncertain|unsure|cannot remember|can't remember|do not remember|don't remember|forgot|forget|approximately|approx\.?|maybe|perhaps)\b)(?=.*\b(?:date|year|name|location|place|when|where)\b)/i]],
+  [[/^(?=.*\b(?:not sure|uncertain|unsure|cannot remember|can't remember|do not remember|don't remember|forgot|forget|approximately|approx\.?|maybe|perhaps)\b)(?=.*\b(?:date|year|name|location|place|when|where)\b)/i]],
   [[/\b(?:different|discrepan|inconsisten|contradict|incorrect|changed my (?:statement|story|account)|mistake|error)\w*\b/i]],
   [[/\b(?:evidence|document|record|report|witness|photo|photograph|medical|certificate|letter|receipt)\w*\b/i]],
-  [[/(?=.*\b(?:target(?:ed)?|because|reason|threat\w*|attack\w*|harm\w*|persecut\w*)\b)(?=.*\b(?:said|told|called|asked|target(?:ed)?|because|reason|political|relig|race|ethnic|activis|opinion|group)\w*\b)/i]],
-  [[/(?=.*\b(?:after|later|continued|since then|following)\b)(?=.*\b(?:change|changed|continued|over time|situation|events)\b)/i]],
+  [[/^(?=.*\b(?:target(?:ed)?|because|reason|threat\w*|attack\w*|harm\w*|persecut\w*)\b)(?=.*\b(?:said|told|called|asked|target(?:ed)?|because|reason|political|relig|race|ethnic|activis|opinion|group)\w*\b)/i]],
+  [[/^(?=.*\b(?:after|later|continued|since then|following)\b)(?=.*\b(?:change|changed|continued|over time|situation|events)\b)/i]],
   [[/\b(?:difficult|hard to discuss|afraid to talk|uncomfortable|cannot discuss|can't discuss)\b/i]],
   [[/\b(?:interpreter|language|dialect|accessib|accommodat|communication)\w*\b/i]],
   [[/\b(?:hearing process|hearing procedure|court procedure|do not understand|don't understand|did not understand|question I asked|asked my lawyer|asked my counsel|interpreter)\w*\b/i]],
@@ -379,20 +481,20 @@ function renderQuestions(id,prompts,sentences){
  const guidance=studyLanguage==="fr"?"Parlez-en à votre avocat(e) et répondez honnêtement avec vos propres mots. Ne devinez pas.":"Discuss this topic with your lawyer and answer truthfully in your own words. Do not guess.";
  document.getElementById(id).innerHTML=prompts.map((prompt,i)=>{
   const source=relevantQuestionPassage(id,i,sentences),question=studyLanguage==="fr"?translated[i]:prompt;
-  const evidence=source?`<p class="source">${escapeHtml(source)}</p>`:`<p class="source">${escapeHtml(guidance)}</p>`;
-  return`<article class="question"><div class="question-top"><span class="qnum">${String(i+1).padStart(2,"0")}</span><span class="qtext">${escapeHtml(question)}</span></div><details><summary>${escapeHtml(source?relatedLabel:missingLabel)}</summary>${evidence}</details></article>`;
+  const evidence=source?`<p class="source" lang="en">${escapeHtml(source)}</p>`:`<p class="source" lang="${studyLanguage}">${escapeHtml(guidance)}</p>`;
+  return`<article class="question"><div class="question-top"><span class="qnum" aria-hidden="true">${String(i+1).padStart(2,"0")}</span><span class="qtext">${escapeHtml(question)}</span></div><details><summary>${escapeHtml(source?relatedLabel:missingLabel)}</summary>${evidence}</details></article>`;
  }).join("");
 }
 function applyStudyLanguage(language){studyLanguage=language;const c=resultCopy[language];Object.keys(c).forEach(key=>{const el=document.getElementById(key);if(el&&typeof c[key]==="string")el.textContent=c[key]});document.getElementById("tab-story").textContent=c.tabStory;document.getElementById("tab-judge").textContent=c.tabJudge;document.getElementById("tab-lawyer").textContent=c.tabLawyer;document.getElementById("studyTabs").setAttribute("aria-label",c.tabs);document.getElementById("languageToggle").setAttribute("aria-label",c.languageToggleLabel);document.getElementById("langEnglish").setAttribute("aria-pressed",String(language==="en"));document.getElementById("langFrench").setAttribute("aria-pressed",String(language==="fr"));document.getElementById("results").setAttribute("lang",language);document.getElementById("resultCount").textContent=c.resultCount(studySentences.length,quizCards.length);document.getElementById("prevBtn").setAttribute("aria-label",c.previous);document.getElementById("nextBtn").setAttribute("aria-label",c.next);renderFacts(studySentences);renderQuiz();renderQuestions("judgeQuestions",judgePrompts,studySentences);renderQuestions("lawyerQuestions",lawyerPrompts,studySentences)}
 function showTab(name){currentTab=name;["story","judge","lawyer"].forEach(t=>{const b=document.getElementById(`tab-${t}`);b.setAttribute("aria-selected",String(t===name));b.tabIndex=t===name?0:-1;document.getElementById(`panel-${t}`).hidden=t!==name})}
-document.querySelectorAll(".tab").forEach(button=>{button.addEventListener("click",()=>showTab(button.id.replace("tab-","")));button.addEventListener("keydown",event=>{if(!["ArrowLeft","ArrowRight"].includes(event.key))return;event.preventDefault();const tabs=["story","judge","lawyer"],next=tabs[(tabs.indexOf(currentTab)+(event.key==="ArrowRight"?1:-1)+tabs.length)%tabs.length];showTab(next);document.getElementById(`tab-${next}`).focus()})});
+document.querySelectorAll(".tab").forEach(button=>{button.addEventListener("click",()=>showTab(button.id.replace("tab-","")));button.addEventListener("keydown",event=>{const order=["story","judge","lawyer"],i=order.indexOf(button.id.replace("tab-","")),map={ArrowRight:(i+1)%3,ArrowLeft:(i+2)%3,Home:0,End:2};if(!(event.key in map))return;event.preventDefault();const next=order[map[event.key]];showTab(next);document.getElementById(`tab-${next}`).focus()})});
 document.getElementById("langEnglish").addEventListener("click",()=>applyStudyLanguage("en"));
 document.getElementById("langFrench").addEventListener("click",()=>applyStudyLanguage("fr"));
-document.getElementById("analyzeBtn").addEventListener("click",()=>{const text=normalizeText(storyText.value);if(!text){setStatus("Add text or choose a file before organizing your history.",true);storyText.focus();return}if(text.length>MAX_TEXT_CHARS){setStatus("This text is longer than 100,000 characters. Shorten it to continue.",true);return}document.getElementById("fullDocumentText").textContent=text;studySentences=sentencesFrom(text);quizCards=makeQuiz(studySentences);quizIndex=0;document.getElementById("results").hidden=false;applyStudyLanguage(studyLanguage);showTab("story");document.getElementById("results").scrollIntoView({behavior:"smooth",block:"start"});setStatus("Your study guide is ready. Check every excerpt against your records.")});
-document.getElementById("revealBtn").addEventListener("click",()=>{const answer=document.getElementById("quizAnswer");answer.hidden=!answer.hidden;document.getElementById("revealBtn").textContent=answer.hidden?"Reveal passage":"Hide passage"});
+document.getElementById("analyzeBtn").addEventListener("click",()=>{const text=normalizeText(storyText.value);if(!text){setStatus("Add text or choose a file before organizing your history.",true);storyText.focus();return}if(text.length>MAX_TEXT_CHARS){setStatus("This text is longer than 100,000 characters. Shorten it to continue.",true);return}document.getElementById("fullDocumentText").textContent=text;studySentences=sentencesFrom(text);quizCards=makeQuiz(studySentences);quizIndex=0;document.getElementById("results").hidden=false;applyStudyLanguage(studyLanguage);showTab("story");const rt=document.getElementById("resultsTitle");rt.tabIndex=-1;document.getElementById("results").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});rt.focus({preventScroll:true});setStatus("Your study guide is ready. Check every excerpt against your records.")});
+document.getElementById("revealBtn").addEventListener("click",()=>{const answer=document.getElementById("quizAnswer");answer.hidden=!answer.hidden;document.getElementById("revealBtn").setAttribute("aria-expanded",String(!answer.hidden))});
 document.getElementById("prevBtn").addEventListener("click",()=>{if(!quizCards.length)return;quizIndex=(quizIndex-1+quizCards.length)%quizCards.length;renderQuiz()});
 document.getElementById("nextBtn").addEventListener("click",()=>{if(!quizCards.length)return;quizIndex=(quizIndex+1)%quizCards.length;renderQuiz()});
-document.getElementById("clearBtn").addEventListener("click",()=>{frenchReadRun++;storyText.value="";fileInput.value="";frenchSpeechFile.value="";document.getElementById("fileName").textContent="Choose a history file";document.getElementById("frenchSpeechFileName").textContent="No French document selected";document.getElementById("fullDocumentText").textContent="";document.getElementById("results").hidden=true;quizCards=[];speechText="";speechMode="";speechSegments=[];speechCharactersTotal=0;stopReading(false);setReaderStatus("Choose “Read for me in English” or upload a French file.");updateCount();setStatus("Your text and study guide have been cleared.");storyText.focus()});
+document.getElementById("clearBtn").addEventListener("click",()=>{["facts","judgeQuestions","lawyerQuestions","quizAnswerText","quizQuestion"].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=""});studySentences=[];frenchReadRun++;storyText.value="";fileInput.value="";frenchSpeechFile.value="";document.getElementById("fileName").textContent="Choose a history file";document.getElementById("frenchSpeechFileName").textContent="No French document selected";document.getElementById("fullDocumentText").textContent="";document.getElementById("results").hidden=true;quizCards=[];clearReaderSource();setReaderStatus("Choose “Read for me in English” or upload a French file.");updateCount();setStatus("Your text and study guide have been cleared.");storyText.focus()});
 </script>
 </body>
 </html>

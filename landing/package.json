@@ -1,0 +1,17 @@
+{
+  "name": "grounded-prep-landing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Single-page React landing page for Grounded Prep (immigration hearing prep). Builds to one self-contained index.html.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
